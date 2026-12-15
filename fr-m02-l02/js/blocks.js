@@ -138,9 +138,10 @@
     var g = el("div", { class: "fgrid" });
     var note = el("div", { class: "notebar" }, tip("<p>" + esc(s.note) + " " + chips(s.noteChips) + "</p>"));
     var cnt = el("div");
-    function update() { var n = Object.keys(state.f).length; cnt.innerHTML = A.counter(n, s.cards.length, "turned"); if (n === s.cards.length) { note.classList.add("show"); complete(st.cur); } }
+    function update() { var n = Math.min(state.fin || 0, s.cards.length); cnt.innerHTML = A.counter(n, s.cards.length, "turned"); if (n === s.cards.length || st.done[st.cur]) note.classList.add("show"); }
     s.cards.forEach(function (k, i) {
-      var b = el("button", { class: "fcard" + (state.f[i] ? " flipped" : ""), style: "animation-delay:" + (0.15 + i * 0.12) + "s", "aria-pressed": state.f[i] ? "true" : "false", onclick: function () {
+      var b = el("button", { class: "fcard" + (state.f[i] ? " flipped" : ""), "data-gi": i, style: "animation-delay:" + (0.15 + i * 0.12) + "s", "aria-pressed": state.f[i] ? "true" : "false", onclick: function () {
+        if (!A.canOpen(s, i)) return; A.playItem(s, i, update);
         var on = !b.classList.contains("flipped"); b.classList.toggle("flipped", on); b.setAttribute("aria-pressed", on ? "true" : "false");
         state.f[i] = 1; update();
       } }, '<span class="face front"><span class="fic">' + svg(k.icon) + '</span><b>' + esc(k.front) + '</b><small>' + svg("replay") + ' Select to turn over</small></span><span class="face back"><b>' + esc(k.front) + "</b><span>" + esc(k.back) + '</span><span class="chips">' + chips(k.chips) + "</span></span>");
@@ -171,7 +172,7 @@
     s.choices.forEach(function (ch, i) {
       var b = el("button", { class: "choice" + (state.v[i] ? " visited" : ""), onclick: function () {
         state.v[i] = 1; b.classList.add("visited"); state.log.push(i); drawMsgs();
-        if (ch.best) { complete(st.cur); showLayer({ kind: "correct", title: "Path " + "ABC"[i] + " \u2013 right call", html: "<p>" + esc(ch.fb.replace(/^Path [ABC] \u2013 right call\. /, "")) + "</p>", buttons: [{ label: "Continue", action: function () { A.next(); } }] }); }
+        if (ch.best) { complete(st.cur); showLayer({ kind: "correct", title: "Path " + "ABC"[i] + " \u2013 right call", html: "<p>" + esc(ch.fb.replace(/^Path [ABC] \u2013 right call\. /, "")) + "</p>", buttons: [{ label: "Continue" }] }); }
         else showLayer({ kind: "wrong", title: ch.fb.split(". ")[0], html: "<p>" + esc(ch.fb.split(". ").slice(1).join(". ")) + "</p>", buttons: [{ label: "Try another path" }] });
       } }, '<span class="ol">' + "ABC"[i] + "</span><span>" + esc(ch.t) + "</span>");
       right.appendChild(b);
