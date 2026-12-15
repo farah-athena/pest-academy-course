@@ -45,7 +45,7 @@
   /* ---------- state ---------- */
   var st = { cur: 0, visited: [], done: [], ss: {}, quiz: { attempts: 0, best: -1, last: -1, passed: false, status: "idle", drawn: null, answers: null, idx: 0, order: null } };
   for (var i = 0; i < N; i++) { st.visited.push(false); st.done.push(false); }
-  var audio = null, audioOn = true, ccOn = true, userGestured = false;
+  var audio = null, vol = 1, audioOn = true, ccOn = true, userGestured = false;
   var $ = function (id) { return document.getElementById(id); };
 
   function bits(a) { return a.map(function (b) { return b ? "1" : "0"; }).join(""); }
@@ -90,12 +90,22 @@
     audio = a;
     a.onended = function () { onTimelineEnd(); updatePlay(); };
     a.onerror = function () { setTimeout(onTimelineEnd, 800); };
-    a.ontimeupdate = function () { var sk = $("seek"); if (a.duration) { sk.value = Math.round(a.currentTime / a.duration * 1000); $("time").textContent = tfmt(a.currentTime) + " / " + tfmt(a.duration); } };
+    a.ontimeupdate = a.onloadedmetadata = a.ondurationchange = function () { if (audio === a) paintSeek(a); };
+    a.volume = vol;
     a.onplay = a.onpause = updatePlay;
     a.muted = !audioOn;
     if (userGestured) { var p = a.play(); if (p && p.catch) p.catch(function () { setTimeout(onTimelineEnd, 800); }); }
     else setTimeout(onTimelineEnd, 800);
     if (!audioOn) setTimeout(onTimelineEnd, 1500);
+  }
+  function paintSeek(a) {
+    var sk = $("seek"); if (!sk) return;
+    var d = a && a.duration && isFinite(a.duration) ? a.duration : 0, t = a ? a.currentTime : 0;
+    var v = d ? Math.round(t / d * 1000) : 0;
+    if (document.activeElement !== sk || !sk._drag) sk.value = v;
+    sk.style.setProperty("--p", (v / 10) + "%");
+    $("time").textContent = tfmt(t) + " / " + tfmt(d);
+    sk.setAttribute("aria-valuetext", tfmt(t) + " of " + tfmt(d));
   }
   function tfmt(t) { t = Math.floor(t || 0); return Math.floor(t / 60) + ":" + ("0" + (t % 60)).slice(-2); }
   function updatePlay() { var b = $("btnPlay"); if (!b) return; var playing = audio && !audio.paused; b.innerHTML = svg(playing ? "pause" : "play"); b.setAttribute("aria-label", playing ? "Pause narration" : "Play narration"); }
@@ -108,11 +118,14 @@
     var i = st.cur;
     $("btnPrev").disabled = i === 0;
     var nx = $("btnNext"); nx.disabled = !st.done[i] || i === N - 1;
-    nx.setAttribute("aria-label", nx.disabled && i < N - 1 ? "Next (complete this slide first)" : "Next");
+    var locked = !st.done[i] && i < N - 1;
+    nx.setAttribute("aria-label", locked ? "Next (locked: complete this slide first)" : (i === N - 1 ? "Next (last slide)" : "Next slide"));
+    var w = $("nxw"); w.classList.toggle("locked", locked); w.setAttribute("data-tip", locked ? "Complete this slide to unlock Next" : (i === N - 1 ? "This is the last slide" : "")); w.title = w.getAttribute("data-tip");
+    nx.innerHTML = (locked ? svg("lock") + " " : "") + 'Next <span class="ar" aria-hidden="true">▶</span>';
     var dn = st.done.filter(Boolean).length;
     $("progFill").style.width = Math.round(dn / N * 100) + "%";
     $("progBar").setAttribute("aria-valuenow", Math.round(dn / N * 100));
-    $("count").textContent = (i + 1) + " / " + N;
+    $("count").textContent = "Slide " + (i + 1) + " of " + N;
     var pe = $("pct"); if (pe) pe.textContent = Math.round(dn / N * 100) + "% complete";
     var items = $("menuList").querySelectorAll("button");
     items.forEach(function (b, k) { b.disabled = !(st.visited[k] || k === i); b.classList.toggle("cur", k === i); b.classList.toggle("ok", st.done[k]); if (k === i) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
@@ -125,8 +138,8 @@
     if (s.type === "title") st.done[i] = true;
     render(s);
     $("slideTitle").textContent = s.menu;
-    $("captions").textContent = s.vo || "";
-    $("seek").value = 0; $("time").textContent = "0:00";
+    $("captions").textContent = s.vo || ""; fit();
+    paintSeek(null);
     save(); refreshNav();
     startAudio(s);
     var h = document.querySelector("#slide .focus-target"); if (h) h.focus({ preventScroll: true });
@@ -602,6 +615,7 @@
 
   /* ---------- boot ---------- */
   function buildChrome() {
+    ICON.lock = '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>';
     document.body.innerHTML = '' +
       '<div id="app">' +
       '<header class="topbar"><button id="btnMenu" class="ib" aria-label="Open menu" aria-expanded="false" aria-controls="menu">' + svg("menu") + '</button>' +
@@ -610,30 +624,45 @@
       '<nav id="menu" class="menu" aria-label="Lesson menu" hidden><h2>Lesson menu</h2><p class="mhelp">You can revisit slides you have viewed.</p><ol id="menuList"></ol></nav>' +
       '<main id="stageWrap"><div id="stage" role="region" aria-label="Slide"><div id="slide"></div><div id="layer" class="layer" aria-live="polite"></div></div></main>' +
       '<div id="captions" class="captions" aria-live="off"></div>' +
-      '<footer class="controls">' +
-      '<button id="btnPlay" class="ib" aria-label="Play narration">' + svg("play") + '</button>' +
-      '<button id="btnReplay" class="ib" aria-label="Replay narration">' + svg("replay") + '</button>' +
-      '<input id="seek" type="range" min="0" max="1000" value="0" aria-label="Narration position">' +
-      '<span id="time" class="time">0:00</span>' +
-      '<button id="btnMute" class="ib" aria-label="Mute narration" aria-pressed="false">' + svg("vol") + '</button>' +
-      '<button id="btnCC" class="ib on" aria-label="Captions and transcript" title="Captions and transcript" aria-pressed="true">' + svg("cc") + '</button>' +
-      '<div class="prog"><div id="progBar" class="pbar" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progFill"></div></div><span id="count" class="count"></span></div>' +
-      '<button id="btnPrev" class="nav">' + svg("prev") + ' Prev</button><button id="btnNext" class="nav primary">Next ' + svg("next") + '</button>' +
+      '<footer class="controls" aria-label="Player controls">' +
+      '<div class="seekrow"><span class="tl">Narration</span>' +
+      '<input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Narration timeline: drag or use arrow keys to seek" aria-valuetext="0:00 of 0:00">' +
+      '<span id="time" class="time">0:00 / 0:00</span></div>' +
+      '<div class="ctlrow">' +
+      '<div class="grp"><button id="btnPlay" class="ib" aria-label="Play narration" title="Play / pause">' + svg("play") + '</button>' +
+      '<button id="btnReplay" class="ib" aria-label="Replay narration" title="Replay">' + svg("replay") + '</button>' +
+      '<button id="btnMute" class="ib" aria-label="Mute narration" title="Mute / unmute" aria-pressed="false">' + svg("vol") + '</button>' +
+      '<input id="vol" type="range" min="0" max="100" value="100" aria-label="Volume" title="Volume">' +
+      '<button id="btnCC" class="ib lab on" aria-label="Captions and transcript" title="Captions and transcript" aria-pressed="true">' + svg("cc") + '<span>CC</span></button>' +
+      '<button id="btnMenu2" class="ib lab" aria-label="Lesson menu" title="Lesson menu" aria-controls="menu">' + svg("menu") + '<span>Menu</span></button></div>' +
+      '<div class="prog"><span id="count" class="count"></span><div id="progBar" class="pbar" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progFill"></div></div></div>' +
+      '<div class="navs"><button id="btnPrev" class="nav" title="Previous slide"><span class="ar" aria-hidden="true">\u25C0</span> Prev</button>' +
+      '<span id="nxw" class="nxw"><button id="btnNext" class="nav primary" title="Next slide">Next <span class="ar" aria-hidden="true">\u25B6</span></button></span></div>' +
+      '</div>' +
       '</footer><div id="live" class="sr" aria-live="polite"></div></div>';
     var ml = $("menuList");
     SL.forEach(function (s, i) { var li = el("li"); li.appendChild(el("button", { onclick: function () { toggleMenu(false); go(i); } }, '<span class="mn">' + (i + 1) + "</span>" + esc(s.menu))); ml.appendChild(li); });
     $("btnMenu").onclick = function () { toggleMenu(); };
+    $("btnMenu2").onclick = function () { toggleMenu(); };
+    $("vol").oninput = function () { vol = this.value / 100; if (audio) audio.volume = vol; if (vol > 0 && !audioOn) $("btnMute").click(); };
     $("btnPrev").onclick = prev; $("btnNext").onclick = next;
     $("btnPlay").onclick = function () { userGestured = true; if (!audio) return startAudio(SL[st.cur]); if (audio.paused) audio.play().catch(function () {}); else audio.pause(); };
     $("btnReplay").onclick = function () { userGestured = true; if (audio) { audio.currentTime = 0; audio.play().catch(function () {}); } };
-    $("seek").oninput = function () { if (audio && audio.duration) audio.currentTime = this.value / 1000 * audio.duration; };
+    $("seek").oninput = function () { if (audio && audio.duration) { audio.currentTime = this.value / 1000 * audio.duration; paintSeek(audio); } };
+    $("seek").addEventListener("keydown", function (e) {
+      if (!audio || !audio.duration) return;
+      var d = { ArrowRight: 5, ArrowUp: 5, ArrowLeft: -5, ArrowDown: -5, PageUp: 15, PageDown: -15 }[e.key];
+      if (e.key === "Home") audio.currentTime = 0; else if (e.key === "End") audio.currentTime = Math.max(0, audio.duration - 0.2); else if (d) audio.currentTime = Math.min(audio.duration, Math.max(0, audio.currentTime + d)); else return;
+      e.preventDefault(); paintSeek(audio);
+    });
     $("btnMute").onclick = function () { audioOn = !audioOn; if (audio) audio.muted = !audioOn; this.innerHTML = svg(audioOn ? "vol" : "mute"); this.setAttribute("aria-pressed", audioOn ? "false" : "true"); this.setAttribute("aria-label", audioOn ? "Mute narration" : "Unmute narration"); if (!audioOn) setTimeout(onTimelineEnd, 300); };
     $("btnCC").onclick = function () { ccOn = !ccOn; this.classList.toggle("on", ccOn); this.setAttribute("aria-pressed", ccOn ? "true" : "false"); $("captions").hidden = !ccOn; fit(); };
     document.addEventListener("pointerdown", function () { userGestured = true; }, { once: true });
     document.addEventListener("keydown", function (e) { userGestured = true; if (e.key === "Escape") { if (!$("menu").hidden) toggleMenu(false); } });
     window.addEventListener("resize", fit);
+    if (window.ResizeObserver) new ResizeObserver(function () { fit(); }).observe($("stageWrap"));
   }
-  function toggleMenu(force) { var m = $("menu"), open = force === undefined ? m.hidden : force; m.hidden = !open; $("btnMenu").setAttribute("aria-expanded", open ? "true" : "false"); if (open) { var b = m.querySelector("button.cur"); if (b) b.focus(); } }
+  function toggleMenu(force) { var m = $("menu"), open = force === undefined ? m.hidden : force; m.hidden = !open; $("btnMenu").setAttribute("aria-expanded", open ? "true" : "false"); $("btnMenu2").setAttribute("aria-expanded", open ? "true" : "false"); if (open) { var b = m.querySelector("button.cur"); if (b) b.focus(); } }
   function boot() {
     var mode = SCORM.init();
     buildChrome();
@@ -646,6 +675,6 @@
     } else go(0);
   }
   window.PLAYER_API = { R: R, el: el, esc: esc, chips: chips, svg: svg, ICON: ICON, base: base, ss: ss, complete: complete, showLayer: showLayer, closeLayer: closeLayer, setPose: setPose, next: next, go: go, st: st, IMG: IMG, PHOTO: PHOTO, counter: counter, revealSet: revealSet, shuffle: shuffle, $: $, C: C };
-  window.PLAYER = { go: go, next: next, prev: prev, state: st, slides: SL, complete: complete };
+  window.PLAYER = { go: go, next: next, prev: prev, state: st, slides: SL, complete: complete, getAudio: function () { return audio; } };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
