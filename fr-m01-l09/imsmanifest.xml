@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="PestAcademy_FR-M01-L09" version="2.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="ORG-FR-M01-L09">
+    <organization identifier="ORG-FR-M01-L09">
+      <title>FR-M01-L09 Contracts and service agreements (Part 2 of 3)</title>
+      <item identifier="ITEM-FR-M01-L09" identifierref="RES-FR-M01-L09" isvisible="true">
+        <title>Contracts and service agreements (Part 2 of 3)</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-FR-M01-L09" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="assets/audio/s01.mp3"/>
+      <file href="assets/audio/s02.mp3"/>
+      <file href="assets/audio/s03.mp3"/>
+      <file href="assets/audio/s04.mp3"/>
+      <file href="assets/audio/s05.mp3"/>
+      <file href="assets/audio/s06.mp3"/>
+      <file href="assets/audio/s07.mp3"/>
+      <file href="assets/audio/s08.mp3"/>
+      <file href="assets/audio/s09.mp3"/>
+      <file href="assets/audio/s10.mp3"/>
+      <file href="assets/audio/s11.mp3"/>
+      <file href="assets/audio/s12.mp3"/>
+      <file href="assets/audio/s13.mp3"/>
+      <file href="assets/audio/s14.mp3"/>
+      <file href="assets/audio/s15.mp3"/>
+      <file href="assets/audio/s16.mp3"/>
+      <file href="assets/audio/s17.mp3"/>
+      <file href="assets/audio/s18.mp3"/>
+      <file href="assets/audio/s19.mp3"/>
+      <file href="assets/fonts/FONTS-LICENSE.txt"/>
+      <file href="assets/fonts/Inter.woff2"/>
+      <file href="assets/fonts/Poppins-Bold.woff2"/>
+      <file href="assets/fonts/Poppins-SemiBold.woff2"/>
+      <file href="assets/img/ill/calendar.jpg"/>
+      <file href="assets/img/ill/gate.jpg"/>
+      <file href="assets/img/ill/hero.jpg"/>
+      <file href="assets/img/ill/invoice.jpg"/>
+      <file href="assets/img/ill/prep.jpg"/>
+      <file href="assets/img/ill/report.jpg"/>
+      <file href="assets/img/ill/review.jpg"/>
+      <file href="assets/img/marcus_celebrate.png"/>
+      <file href="assets/img/marcus_concerned.png"/>
+      <file href="assets/img/marcus_explain.png"/>
+      <file href="assets/img/marcus_think.png"/>
+      <file href="assets/img/marcus_welcome.png"/>
+      <file href="css/player.css"/>
+      <file href="index.html"/>
+      <file href="js/blocks.js"/>
+      <file href="js/content.js"/>
+      <file href="js/lesson.js"/>
+      <file href="js/player.js"/>
+      <file href="js/scorm12.js"/>
+      <file href="resources/FR-M01-L09_Account_Rhythm_Job_Aid.pdf"/>
+    </resource>
+  </resources>
+</manifest>
