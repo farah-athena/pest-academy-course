@@ -1,4 +1,4 @@
-/* FR-M01-L15 content - rebuilt QA-fix lesson (custom player v2) */
+/* FR-M01-L15 content - rebuilt QA-fix lesson (custom player v3: cue-synced VO, locked navigation) */
 window.COURSE = {
  "id": "FR-M01-L15",
  "title": "Module 1 check",
@@ -79,7 +79,49 @@ window.COURSE = {
     "check"
    ],
    "note": "Golden State Pest Solutions and all people, jobs and cases in this lesson are fictional.",
-   "vo": "Welcome to the Module 1 check. I'm Marcus Bell. Over fourteen lessons you've covered your role and license, the rules, the notices, contracts, advertising and enforcement. Today we pull it all together. A quick recap, some warm-ups, two real-world cases, and then the scored check. Select Start when you're ready."
+   "vo": "Hi, it's Marcus. You've made it to the Module 1 check: California laws and regulations, your license-ready review. This is Field Representative, Module 1, Lesson 15. In four words: Recap, Warm-ups, Cases and Module check. It takes about 30 minutes. Keep your audio on, or turn on captions with the CC button. Quick note: Golden State Pest Solutions and all people, jobs and cases in this lesson are fictional. This is where it all comes together: your role and license, the Board's rules, notices, contracts, advertising and enforcement. First, let's see how the Module 1 check works.",
+   "vo_in": "Hi, it's Marcus. You've made it to the Module 1 check: California laws and regulations, your license-ready review.",
+   "vo_out": "This is where it all comes together: your role and license, the Board's rules, notices, contracts, advertising and enforcement. First, let's see how the Module 1 check works.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s01_intro.mp3",
+     "dur": 37.436,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Hi, it's Marcus. You've made it to the Module 1 check: California laws and regulations, your license-ready review.",
+       "sel": ".hero-card h1, .hero-card .sub"
+      },
+      {
+       "t": 7.401,
+       "text": "This is Field Representative, Module 1, Lesson 15.",
+       "sel": ".hero-card .tag"
+      },
+      {
+       "t": 10.833,
+       "text": "In four words: Recap, Warm-ups, Cases and Module check.",
+       "sel": ".tchips"
+      },
+      {
+       "t": 15.21,
+       "text": "It takes about 30 minutes. Keep your audio on, or turn on captions with the CC button.",
+       "sel": ".hero-card .meta"
+      },
+      {
+       "t": 20.688,
+       "text": "Quick note: Golden State Pest Solutions and all people, jobs and cases in this lesson are fictional.",
+       "sel": ".fict"
+      },
+      {
+       "t": 26.597,
+       "text": "This is where it all comes together: your role and license, the Board's rules, notices, contracts, advertising and enforcement. First, let's see how the Module 1 check works.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s02",
@@ -134,7 +176,64 @@ window.COURSE = {
     "target"
    ],
    "footer": "Pass mark 80% (12 of 15) · 2 attempts · No time limit",
-   "vo": "Here's how it works. This is a check, not a new lesson. First, a short recap of the five topic groups. Then warm-ups and two cases. None of that is scored. The scored part is fifteen questions, drawn at random from twenty, with every group covered. At the end, a map shows you which lessons to revisit. You need eighty percent, that's twelve out of fifteen, and you have two attempts."
+   "vo": "So, here's how the Module 1 check works, and what you'll be able to do by the end. Here's the map: L01–L07, Role, rules and notices; then L08–L14, Contracts, advertising, enforcement; then lesson 15, Module 1 check, which is where you are now. By the end of this lesson, you'll be able to do four things. One: Recap. You'll recall the key rules from the five Module 1 topic groups. You'll find that in Business and Professions Code sections 8507, 8538, 8638 and 8620. Two: Warm-ups and cases. You'll apply rules from several groups to integrated field cases (practice, not scored). That part is practice, so it isn't scored. Three: Module check. You'll pass a 15-question check drawn from all five groups at 80%. 15 of 20 and 2 attempts. Four: Your map. You'll use the results map to choose which lessons to revisit. That's how remediation works in this course. You need 80% to pass, that's 12 out of 15. You get 2 attempts, and there's no time limit. That's how it works. Let's start with a map of everything you've covered.",
+   "vo_in": "So, here's how the Module 1 check works, and what you'll be able to do by the end.",
+   "vo_out": "That's how it works. Let's start with a map of everything you've covered.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s02_intro.mp3",
+     "dur": 71.497,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So, here's how the Module 1 check works, and what you'll be able to do by the end.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.538,
+       "text": "Here's the map: L01–L07, Role, rules and notices; then L08–L14, Contracts, advertising, enforcement; then lesson 15, Module 1 check, which is where you are now.",
+       "sel": ".stepper"
+      },
+      {
+       "t": 19.231,
+       "text": "By the end of this lesson, you'll be able to do four things.",
+       "sel": ".objhead, .stem"
+      },
+      {
+       "t": 22.457,
+       "text": "One: Recap. You'll recall the key rules from the five Module 1 topic groups. You'll find that in Business and Professions Code sections 8507, 8538, 8638 and 8620.",
+       "sel": ".ocards .ocard:nth-child(1)"
+      },
+      {
+       "t": 36.313,
+       "text": "Two: Warm-ups and cases. You'll apply rules from several groups to integrated field cases (practice, not scored). That part is practice, so it isn't scored.",
+       "sel": ".ocards .ocard:nth-child(2)"
+      },
+      {
+       "t": 46.202,
+       "text": "Three: Module check. You'll pass a 15-question check drawn from all five groups at 80%. 15 of 20 and 2 attempts.",
+       "sel": ".ocards .ocard:nth-child(3)"
+      },
+      {
+       "t": 54.771,
+       "text": "Four: Your map. You'll use the results map to choose which lessons to revisit. That's how remediation works in this course.",
+       "sel": ".ocards .ocard:nth-child(4)"
+      },
+      {
+       "t": 61.908,
+       "text": "You need 80% to pass, that's 12 out of 15. You get 2 attempts, and there's no time limit.",
+       "sel": ".stats"
+      },
+      {
+       "t": 67.877,
+       "text": "That's how it works. Let's start with a map of everything you've covered.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s03",
@@ -192,7 +291,155 @@ window.COURSE = {
     }
    ],
    "note": "The module check draws questions from all five groups.",
-   "vo": "Module 1 falls into five groups. A, your role and license. B, the Board's rules in practice. C, notices and disclosures. D, contracts and advertising. And E, enforcement and discipline. The check draws from all five. Select each group."
+   "vo": "Here's your Module 1 map. Let's go through the five areas, point by point. Select each group. Go in order: each one unlocks when the one before it has finished. You've got five points: A · Role and license, B · Board rules in practice, C · Notices and disclosures, D · Contracts and advertising and E · Enforcement and discipline. Let's start with A · Role and license, marked L01 to L03. What a field representative is, what you may and may not do, branches, supervision and shared accountability. That's sections 8507 and 8560. Next up, B · Board rules in practice, marked L04 to L05. Following the Act and the Board's rules in daily work, and keeping honest records. The rule is in section 8641 and the Board's regulations, Title 16, section 1970. Now, C · Notices and disclosures, marked L06 to L07. The pesticide notice and the right to cancel a sale made at home. That comes from section 8538 and Civil Code section 1689.6. Then there's D · Contracts and advertising, marked L08 to L12. Service agreements, the contract price, and honest advertising and sales claims. You'll find that in sections 8638 and 8648. And finally, E · Enforcement and discipline, marked L13 to L14. Who enforces, the grounds, who answers, citations, county actions and discipline. That's sections 8620 and 8617 and regulation 1920. One more tip: the module check draws questions from all five groups. That's the whole module on one map. Let's recap each area, starting with A: role and license.",
+   "vo_in": "Here's your Module 1 map. Let's go through the five areas, point by point.",
+   "vo_out": "That's the whole module on one map. Let's recap each area, starting with A: role and license.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s03_intro.mp3",
+     "dur": 20.226,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's your Module 1 map. Let's go through the five areas, point by point.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.63,
+       "text": "Select each group. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 9.248,
+       "text": "You've got five points: A · Role and license, B · Board rules in practice, C · Notices and disclosures, D · Contracts and advertising and E · Enforcement and discipline.",
+       "sel": ".tl-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s03_i0.mp3",
+      "dur": 14.893,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with A · Role and license, marked L01 to L03.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 4.797,
+        "text": "What a field representative is, what you may and may not do, branches, supervision and shared accountability.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 11.276,
+        "text": "That's sections 8507 and 8560.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s03_i1.mp3",
+      "dur": 17.184,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, B · Board rules in practice, marked L04 to L05.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 5.206,
+        "text": "Following the Act and the Board's rules in daily work, and keeping honest records.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 9.909,
+        "text": "The rule is in section 8641 and the Board's regulations, Title 16, section 1970.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s03_i2.mp3",
+      "dur": 15.324,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, C · Notices and disclosures, marked L06 to L07.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 5.054,
+        "text": "The pesticide notice and the right to cancel a sale made at home.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 8.645,
+        "text": "That comes from section 8538 and Civil Code section 1689.6.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s03_i3.mp3",
+      "dur": 13.894,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Then there's D · Contracts and advertising, marked L08 to L12.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 4.532,
+        "text": "Service agreements, the contract price, and honest advertising and sales claims.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 9.62,
+        "text": "You'll find that in sections 8638 and 8648.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s03_i4.mp3",
+      "dur": 15.904,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, E · Enforcement and discipline, marked L13 to L14.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 5.265,
+        "text": "Who enforces, the grounds, who answers, citations, county actions and discipline.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 10.594,
+        "text": "That's sections 8620 and 8617 and regulation 1920.",
+        "sel": ".detail .chips"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s03_outro.mp3",
+     "dur": 10.125,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "One more tip: the module check draws questions from all five groups.",
+       "sel": ".notebar"
+      },
+      {
+       "t": 4.178,
+       "text": "That's the whole module on one map. Let's recap each area, starting with A: role and license.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s04",
@@ -238,7 +485,124 @@ window.COURSE = {
      ]
     }
    ],
-   "vo": "Group A, your role. You secure work, inspect, identify infestations, apply and bid. Always on behalf of a registered company. Never on your own. Your license covers your branch only. For Branch 2, that's household pests, without fumigation. And you share accountability with the company, your QM, and the people you supervise. Select each tab."
+   "vo": "First, recap A: role and license. This is who you are on the job. Select each tab. Go in order: each one unlocks when the one before it has finished. You've got four tabs: Who you are, On whose behalf, Your branch and Shared accountability. Let's start with Who you are. A field representative is licensed to secure work, identify infestations, inspect, apply pesticides and submit bids or otherwise contract. More than an applicator; less than an operator. The rule is in section 8507. Next up, On whose behalf. All of it on behalf of a registered company. You may not contract for or do pest control work on your own behalf, no side jobs. Now, Your branch. Licenses are limited to the branches you qualified for. Branch 2 = household pests, excluding fumigation with poisonous or lethal gases. Soliciting or inspecting in another branch is a ground for discipline. That comes from sections 8560 and 8651. And finally, Shared accountability. You answer on your own license; the company and its qualifying manager can answer too. A licensed applicator you supervise doesn't shield you. You'll find that in sections 8642, 8624 and 8665. That's your role in a nutshell. Next, let's turn over the cards for recap B and C: rules, notices and records.",
+   "vo_in": "First, recap A: role and license. This is who you are on the job.",
+   "vo_out": "That's your role in a nutshell. Next, let's turn over the cards for recap B and C: rules, notices and records.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s04_intro.mp3",
+     "dur": 15.26,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "First, recap A: role and license. This is who you are on the job.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.928,
+       "text": "Select each tab. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 9.617,
+       "text": "You've got four tabs: Who you are, On whose behalf, Your branch and Shared accountability.",
+       "sel": ".tabs-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s04_i0.mp3",
+      "dur": 16.198,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with Who you are.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.469,
+        "text": "A field representative is licensed to secure work, identify infestations, inspect, apply pesticides and submit bids or otherwise contract. More than an applicator; less than an operator.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 13.527,
+        "text": "The rule is in section 8507.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s04_i1.mp3",
+      "dur": 9.209,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, On whose behalf.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.81,
+        "text": "All of it on behalf of a registered company. You may not contract for or do pest control work on your own behalf, no side jobs.",
+        "sel": ".detail .notice > p"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s04_i2.mp3",
+      "dur": 18.104,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, Your branch.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.691,
+        "text": "Licenses are limited to the branches you qualified for. Branch 2 = household pests, excluding fumigation with poisonous or lethal gases. Soliciting or inspecting in another branch is a ground for discipline.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 14.16,
+        "text": "That comes from sections 8560 and 8651.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s04_i3.mp3",
+      "dur": 16.27,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, Shared accountability.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 2.365,
+        "text": "You answer on your own license; the company and its qualifying manager can answer too. A licensed applicator you supervise doesn't shield you.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 10.339,
+        "text": "You'll find that in sections 8642, 8624 and 8665.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s04_outro.mp3",
+     "dur": 7.535,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "That's your role in a nutshell. Next, let's turn over the cards for recap B and C: rules, notices and records.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s05",
@@ -286,7 +650,129 @@ window.COURSE = {
    "noteChips": [
     "BPC 8538 · 8642"
    ],
-   "vo": "Groups B and C. The pesticide notice says what, which product, and who to call, with the caution statement word for word. It goes to the owner and the tenant, before the application. A sale at home comes with the right to cancel. And every application is recorded, honestly, for three years. Turn each card."
+   "vo": "Here's recap B and C: rules, notices and records. Turn over each card in order. Select each card to turn it over. Go in order: each one unlocks when the one before it has finished. You've got four cards: The notice, Who and when, Right to cancel and Records. Let's start with The notice. Pest, pesticide and active ingredient, caution statement word for word, contacts, frequency. That's section 8538. Next up, Who and when. Owner (or agent) and tenant, before a Branch 2 application, new notice if the pesticide changes. Now, Right to cancel. $25+ sale at home, midnight of the 3rd business day (5th if 65+), same language, Notice of Cancellation. The rule is in Civil Code sections 1689.6 and 1689.7. And finally, Records. Each application recorded and kept at least 3 years. Falsifying a record is a fraudulent act. That comes from regulation 1970 and sections 8652 and 8642. One more note: no notice, no application, and never alter a record. Those are the rules you'll use on almost every job. Let's warm up with a quick question.",
+   "vo_in": "Here's recap B and C: rules, notices and records. Turn over each card in order.",
+   "vo_out": "Those are the rules you'll use on almost every job. Let's warm up with a quick question.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s05_intro.mp3",
+     "dur": 16.144,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's recap B and C: rules, notices and records. Turn over each card in order.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 5.751,
+       "text": "Select each card to turn it over. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 11.138,
+       "text": "You've got four cards: The notice, Who and when, Right to cancel and Records.",
+       "sel": ".fgrid"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s05_i0.mp3",
+      "dur": 9.689,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with The notice.",
+        "sel": null
+       },
+       {
+        "t": 1.539,
+        "text": "Pest, pesticide and active ingredient, caution statement word for word, contacts, frequency.",
+        "sel": ".fgrid .fcard:nth-child(1) .back > span:not(.chips)"
+       },
+       {
+        "t": 7.587,
+        "text": "That's section 8538.",
+        "sel": ".fgrid .fcard:nth-child(1) .back .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s05_i1.mp3",
+      "dur": 8.248,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, Who and when.",
+        "sel": null
+       },
+       {
+        "t": 1.849,
+        "text": "Owner (or agent) and tenant, before a Branch 2 application, new notice if the pesticide changes.",
+        "sel": ".fgrid .fcard:nth-child(2) .back > span:not(.chips)"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s05_i2.mp3",
+      "dur": 17.606,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, Right to cancel.",
+        "sel": null
+       },
+       {
+        "t": 1.741,
+        "text": "$25+ sale at home, midnight of the 3rd business day (5th if 65+), same language, Notice of Cancellation.",
+        "sel": ".fgrid .fcard:nth-child(3) .back > span:not(.chips)"
+       },
+       {
+        "t": 10.128,
+        "text": "The rule is in Civil Code sections 1689.6 and 1689.7.",
+        "sel": ".fgrid .fcard:nth-child(3) .back .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s05_i3.mp3",
+      "dur": 13.654,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, Records.",
+        "sel": null
+       },
+       {
+        "t": 1.964,
+        "text": "Each application recorded and kept at least 3 years. Falsifying a record is a fraudulent act.",
+        "sel": ".fgrid .fcard:nth-child(4) .back > span:not(.chips)"
+       },
+       {
+        "t": 7.54,
+        "text": "That comes from regulation 1970 and sections 8652 and 8642.",
+        "sel": ".fgrid .fcard:nth-child(4) .back .chips"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s05_outro.mp3",
+     "dur": 9.067,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "One more note: no notice, no application, and never alter a record.",
+       "sel": ".notebar"
+      },
+      {
+       "t": 4.516,
+       "text": "Those are the rules you'll use on almost every job. Let's warm up with a quick question.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s06",
@@ -320,7 +806,69 @@ window.COURSE = {
    "answer": 2,
    "correct": "Correct. A field representative works on behalf of a registered company and shall not contract for or perform pest control work on his or her own behalf (BPC 8507).",
    "wrong": "On whose behalf does a field rep work?",
-   "vo": "Warm-up one. A cash job on a Saturday, off the books. What do you say?"
+   "vo": "Here's warm-up 1. A customer asks you for a side job, off the books. A customer asks you to treat her sister's house on Saturday for cash, 'off the books'. You're a licensed Branch 2 field representative. What's the right answer? Here are the facts. You: Branch 2 field rep. Ask: Saturday, cash. For: Customer's sister. A: Yes, your license lets you do general pest work. B: Yes, if you use the company's products. C: No, a field representative may not contract for or do pest control work on their own behalf. D: No, only because it's a weekend. Pick one, then select Submit. So remember: a field rep works on behalf of a registered company, and can't contract for or do pest control work on their own behalf. Next, let's recap D: contracts and advertising.",
+   "vo_in": "Here's warm-up 1. A customer asks you for a side job, off the books.",
+   "vo_out": "So remember: a field rep works on behalf of a registered company, and can't contract for or do pest control work on their own behalf. Next, let's recap D: contracts and advertising.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s06_intro.mp3",
+     "dur": 38.595,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's warm-up 1. A customer asks you for a side job, off the books.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.435,
+       "text": "A customer asks you to treat her sister's house on Saturday for cash, 'off the books'. You're a licensed Branch 2 field representative. What's the right answer?",
+       "sel": ".qtext"
+      },
+      {
+       "t": 13.198,
+       "text": "Here are the facts. You: Branch 2 field rep. Ask: Saturday, cash. For: Customer's sister.",
+       "sel": ".casecard"
+      },
+      {
+       "t": 20.613,
+       "text": "A: Yes, your license lets you do general pest work.",
+       "sel": ".opts .opt:nth-child(1)"
+      },
+      {
+       "t": 24.431,
+       "text": "B: Yes, if you use the company's products.",
+       "sel": ".opts .opt:nth-child(2)"
+      },
+      {
+       "t": 27.652,
+       "text": "C: No, a field representative may not contract for or do pest control work on their own behalf.",
+       "sel": ".opts .opt:nth-child(3)"
+      },
+      {
+       "t": 33.789,
+       "text": "D: No, only because it's a weekend.",
+       "sel": ".opts .opt:nth-child(4)"
+      },
+      {
+       "t": 36.627,
+       "text": "Pick one, then select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s06_outro.mp3",
+     "dur": 11.957,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: a field rep works on behalf of a registered company, and can't contract for or do pest control work on their own behalf. Next, let's recap D: contracts and advertising.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s07",
@@ -376,7 +924,171 @@ window.COURSE = {
      ]
     }
    ],
-   "vo": "Group D, contracts and advertising. Sell what the agreement says. The company must finish the job for the contract price. Changes go through the company, in writing. Don't oversell. Don't put false claims in any material. And if you sold it at the kitchen table, the cancel paperwork goes with it. Select each step."
+   "vo": "Now, recap D: contracts and advertising, step by step. Select each step. Go in order: each one unlocks when the one before it has finished. You've got six steps: Scope in writing, Contract price, Changes, No overselling, Advertising and Sold at home?. Step 1: Scope in writing. Sell what the agreement says, frequency, areas, pests, price. That part is company practice, not a legal rule. Step 2: Contract price. The company must complete the work for the price in the contract or in a modification of it. You'll find that in section 8638. Step 3: Changes. Changes go through the company, in writing; don't depart from the agreed specifications without the owner's consent. That's section 8635. The rest is company practice, not a legal rule. Step 4: No overselling. No 'guaranteed forever' or 'totally non-toxic' claims. Misleading a customer can be a fraudulent act. The rule is in section 8642 and regulation 1999.5. Step 5: Advertising. No false statements about the company in flyers, posts or door hangers. That comes from section 8648. Step 6: Sold at home?. The right-to-cancel paperwork goes with it. You'll find that in Civil Code section 1689.7. That covers contracts and advertising. Let's try warm-up 2.",
+   "vo_in": "Now, recap D: contracts and advertising, step by step.",
+   "vo_out": "That covers contracts and advertising. Let's try warm-up 2.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s07_intro.mp3",
+     "dur": 16.544,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Now, recap D: contracts and advertising, step by step.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.719,
+       "text": "Select each step. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 9.421,
+       "text": "You've got six steps: Scope in writing, Contract price, Changes, No overselling, Advertising and Sold at home?.",
+       "sel": ".proc-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s07_i0.mp3",
+      "dur": 9.61,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 1: Scope in writing.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.182,
+        "text": "Sell what the agreement says, frequency, areas, pests, price.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 6.693,
+        "text": "That part is company practice, not a legal rule.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s07_i1.mp3",
+      "dur": 9.433,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 2: Contract price.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.228,
+        "text": "The company must complete the work for the price in the contract or in a modification of it.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 6.821,
+        "text": "You'll find that in section 8638.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s07_i2.mp3",
+      "dur": 13.555,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 3: Changes.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 1.992,
+        "text": "Changes go through the company, in writing; don't depart from the agreed specifications without the owner's consent.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 8.223,
+        "text": "That's section 8635. The rest is company practice, not a legal rule.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s07_i3.mp3",
+      "dur": 14.634,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 4: No overselling.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.231,
+        "text": "No 'guaranteed forever' or 'totally non-toxic' claims. Misleading a customer can be a fraudulent act.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 9.047,
+        "text": "The rule is in section 8642 and regulation 1999.5.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s07_i4.mp3",
+      "dur": 8.832,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 5: Advertising.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.134,
+        "text": "No false statements about the company in flyers, posts or door hangers.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 6.379,
+        "text": "That comes from section 8648.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s07_i5.mp3",
+      "dur": 8.981,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 6: Sold at home?.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.106,
+        "text": "The right-to-cancel paperwork goes with it.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 4.373,
+        "text": "You'll find that in Civil Code section 1689.7.",
+        "sel": ".detail .chips"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s07_outro.mp3",
+     "dur": 4.006,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "That covers contracts and advertising. Let's try warm-up 2.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s08",
@@ -410,7 +1122,69 @@ window.COURSE = {
    "answer": 2,
    "correct": "Correct. The owner (or owner's agent) and the tenant receive the notice, before the application (BPC 8538(a), (b)).",
    "wrong": "Who lives there, and who owns it?",
-   "vo": "Warm-up two. A rented duplex. Who gets the notice?"
+   "vo": "Here's warm-up 2. A landlord owns a duplex, and both units are rented. A landlord owns a duplex; both units are rented. Before the first Branch 2 treatment, who must receive the pesticide notice? Here are the facts. Site: Duplex, 2 units. Owner: Landlord. Occupants: Tenants in both units. A: Only the landlord. B: Only the tenants. C: The landlord (or agent) and the tenants. D: Whoever is home on the day. Pick one, then select Submit. So remember: the owner or the owner's agent, and the tenant, get the notice before the application. Next, let's recap E: enforcement.",
+   "vo_in": "Here's warm-up 2. A landlord owns a duplex, and both units are rented.",
+   "vo_out": "So remember: the owner or the owner's agent, and the tenant, get the notice before the application. Next, let's recap E: enforcement.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s08_intro.mp3",
+     "dur": 30.508,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's warm-up 2. A landlord owns a duplex, and both units are rented.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.564,
+       "text": "A landlord owns a duplex; both units are rented. Before the first Branch 2 treatment, who must receive the pesticide notice?",
+       "sel": ".qtext"
+      },
+      {
+       "t": 12.044,
+       "text": "Here are the facts. Site: Duplex, 2 units. Owner: Landlord. Occupants: Tenants in both units.",
+       "sel": ".casecard"
+      },
+      {
+       "t": 19.694,
+       "text": "A: Only the landlord.",
+       "sel": ".opts .opt:nth-child(1)"
+      },
+      {
+       "t": 21.596,
+       "text": "B: Only the tenants.",
+       "sel": ".opts .opt:nth-child(2)"
+      },
+      {
+       "t": 23.3,
+       "text": "C: The landlord (or agent) and the tenants.",
+       "sel": ".opts .opt:nth-child(3)"
+      },
+      {
+       "t": 26.476,
+       "text": "D: Whoever is home on the day.",
+       "sel": ".opts .opt:nth-child(4)"
+      },
+      {
+       "t": 28.54,
+       "text": "Pick one, then select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s08_outro.mp3",
+     "dur": 8.984,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: the owner or the owner's agent, and the tenant, get the notice before the application. Next, let's recap E: enforcement.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s09",
@@ -458,7 +1232,124 @@ window.COURSE = {
      ]
     }
    ],
-   "vo": "Group E, enforcement. The Board, the county, DPR and the courts. The grounds you can trigger, and who answers with you. The deadlines: ten, twenty and thirty days. And the penalties, from a citation to losing a license. Select each tab."
+   "vo": "Now, recap E: enforcement. This is what happens when things go wrong. Select each tab. Go in order: each one unlocks when the one before it has finished. You've got four tabs: Who enforces, Grounds and who answers, Deadlines and Penalties. Let's start with Who enforces. The Board (licenses, complaints, discipline), the County Agricultural Commissioner (lead agency for inspections of pesticide use), DPR, the courts. The Board must investigate a verified written complaint. That's sections 8620 and 8616.5. Next up, Grounds and who answers. Misleading customers, wrong branch, false claims, careless pesticide use. You, the company and its QM can all answer. Leaving or letting a license lapse doesn't end a case. The rule is in sections 8642, 8651, 8624 and 8625. Now, Deadlines. Board citation: ask for an informal conference in writing within 10 days; an administrative hearing within 30 days. County proposed action: ask for a hearing in writing within 20 days. Notice of noncompliance: stop that work now. That comes from regulation 1920 and sections 8617 and 8646.5. And finally, Penalties. Board citation: fine up to $5,000. County: suspend your right to work in the county for up to 3 working days, plus fines. Board: suspension or revocation; a civil penalty in lieu of a 20 to 45-day suspension of up to $10,000. Ignoring a citation can lead to discipline. That's how enforcement works. Let's try warm-up 3.",
+   "vo_in": "Now, recap E: enforcement. This is what happens when things go wrong.",
+   "vo_out": "That's how enforcement works. Let's try warm-up 3.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s09_intro.mp3",
+     "dur": 15.106,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Now, recap E: enforcement. This is what happens when things go wrong.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.835,
+       "text": "Select each tab. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 9.524,
+       "text": "You've got four tabs: Who enforces, Grounds and who answers, Deadlines and Penalties.",
+       "sel": ".tabs-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s09_i0.mp3",
+      "dur": 19.637,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with Who enforces.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.71,
+        "text": "The Board (licenses, complaints, discipline), the County Agricultural Commissioner (lead agency for inspections of pesticide use), DPR, the courts. The Board must investigate a verified written complaint.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 14.899,
+        "text": "That's sections 8620 and 8616.5.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s09_i1.mp3",
+      "dur": 20.775,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, Grounds and who answers.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 2.373,
+        "text": "Misleading customers, wrong branch, false claims, careless pesticide use. You, the company and its QM can all answer. Leaving or letting a license lapse doesn't end a case.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 13.238,
+        "text": "The rule is in sections 8642, 8651, 8624 and 8625.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s09_i2.mp3",
+      "dur": 23.251,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, Deadlines.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.414,
+        "text": "Board citation: ask for an informal conference in writing within 10 days; an administrative hearing within 30 days. County proposed action: ask for a hearing in writing within 20 days. Notice of noncompliance: stop that work now.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 15.851,
+        "text": "That comes from regulation 1920 and sections 8617 and 8646.5.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s09_i3.mp3",
+      "dur": 21.085,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, Penalties.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 2.09,
+        "text": "Board citation: fine up to $5,000. County: suspend your right to work in the county for up to 3 working days, plus fines. Board: suspension or revocation; a civil penalty in lieu of a 20 to 45-day suspension of up to $10,000. Ignoring a citation can lead to discipline.",
+        "sel": ".detail .notice > p"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s09_outro.mp3",
+     "dur": 3.198,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "That's how enforcement works. Let's try warm-up 3.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s10",
@@ -492,7 +1383,69 @@ window.COURSE = {
    "answer": 1,
    "correct": "Correct. In writing, within 10 days of service or receipt (16 CCR 1920(e)(1)). An administrative hearing is requested separately, within 30 days.",
    "wrong": "20 days is the county hearing.",
-   "vo": "Warm-up three. A citation in the mail, and the company wants an informal conference. How long, and how?"
+   "vo": "Here's warm-up 3. A Board citation arrives by certified mail. A Board citation arrives by certified mail. The company wants an informal conference. Within how many days must it ask, and how? Here are the facts. Received: Mon 7 Dec. From: Board Registrar. Wants: Informal conference. A: 30 days, by phone. B: 10 days, in writing. C: 20 days, in writing. D: 60 days, by email or phone. Pick one, then select Submit. So remember: an informal conference is requested in writing within 10 days, and an administrative hearing is requested separately, within 30 days. Next, a quick true or not round across the module.",
+   "vo_in": "Here's warm-up 3. A Board citation arrives by certified mail.",
+   "vo_out": "So remember: an informal conference is requested in writing within 10 days, and an administrative hearing is requested separately, within 30 days. Next, a quick true or not round across the module.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s10_intro.mp3",
+     "dur": 31.775,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's warm-up 3. A Board citation arrives by certified mail.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.33,
+       "text": "A Board citation arrives by certified mail. The company wants an informal conference. Within how many days must it ask, and how?",
+       "sel": ".qtext"
+      },
+      {
+       "t": 12.224,
+       "text": "Here are the facts. Received: Mon 7 Dec. From: Board Registrar. Wants: Informal conference.",
+       "sel": ".casecard"
+      },
+      {
+       "t": 19.877,
+       "text": "A: 30 days, by phone.",
+       "sel": ".opts .opt:nth-child(1)"
+      },
+      {
+       "t": 22.48,
+       "text": "B: 10 days, in writing.",
+       "sel": ".opts .opt:nth-child(2)"
+      },
+      {
+       "t": 24.668,
+       "text": "C: 20 days, in writing.",
+       "sel": ".opts .opt:nth-child(3)"
+      },
+      {
+       "t": 26.834,
+       "text": "D: 60 days, by email or phone.",
+       "sel": ".opts .opt:nth-child(4)"
+      },
+      {
+       "t": 29.808,
+       "text": "Pick one, then select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s10_outro.mp3",
+     "dur": 12.811,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: an informal conference is requested in writing within 10 days, and an administrative hearing is requested separately, within 30 days. Next, a quick true or not round across the module.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s11",
@@ -547,7 +1500,84 @@ window.COURSE = {
    "need": 5,
    "correct": "Correct – 5 of 5. Friday signing: Saturday (1), Monday (2), Tuesday (3) – midnight Tuesday. A county can suspend work in that county; licenses are the Board's.",
    "wrong": "Not quite. Check branches, day counts and what a county can do.",
-   "vo": "Let's mix the groups. Eight statements from across the module. Pick the five that are true, and select Check."
+   "vo": "Across the module: true or not? Read each statement carefully. Select the 5 statements that are true, then select Check. Number 1: A field representative may submit bids on behalf of a registered company. Number 2: Branch 2 includes fumigation with poisonous or lethal gases. Number 3: Application records are kept for at least 3 years. Number 4: A customer who signed at home on Friday can cancel until midnight Monday. Number 5: The company must complete work for the price stated in the contract. Number 6: A false statement in a company flyer can be a ground for discipline. Number 7: A county commissioner can revoke your license statewide. Number 8: You must stop work when given a notice of noncompliance. Choose your five, then select Check. Nicely done. So remember: for a Friday signing, the deadline is midnight Tuesday, and a county can suspend work in that county, but licenses are the Board's. Now, which rule applies? Let's sort some situations.",
+   "vo_in": "Across the module: true or not? Read each statement carefully.",
+   "vo_out": "Nicely done. So remember: for a Friday signing, the deadline is midnight Tuesday, and a county can suspend work in that county, but licenses are the Board's. Now, which rule applies? Let's sort some situations.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s11_intro.mp3",
+     "dur": 45.394,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Across the module: true or not? Read each statement carefully.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.518,
+       "text": "Select the 5 statements that are true, then select Check.",
+       "sel": ".instr"
+      },
+      {
+       "t": 7.638,
+       "text": "Number 1: A field representative may submit bids on behalf of a registered company.",
+       "sel": ".clist .citem:nth-child(1)"
+      },
+      {
+       "t": 12.558,
+       "text": "Number 2: Branch 2 includes fumigation with poisonous or lethal gases.",
+       "sel": ".clist .citem:nth-child(2)"
+      },
+      {
+       "t": 17.227,
+       "text": "Number 3: Application records are kept for at least 3 years.",
+       "sel": ".clist .citem:nth-child(3)"
+      },
+      {
+       "t": 21.04,
+       "text": "Number 4: A customer who signed at home on Friday can cancel until midnight Monday.",
+       "sel": ".clist .citem:nth-child(4)"
+      },
+      {
+       "t": 26.171,
+       "text": "Number 5: The company must complete work for the price stated in the contract.",
+       "sel": ".clist .citem:nth-child(5)"
+      },
+      {
+       "t": 30.652,
+       "text": "Number 6: A false statement in a company flyer can be a ground for discipline.",
+       "sel": ".clist .citem:nth-child(6)"
+      },
+      {
+       "t": 35.263,
+       "text": "Number 7: A county commissioner can revoke your license statewide.",
+       "sel": ".clist .citem:nth-child(7)"
+      },
+      {
+       "t": 39.278,
+       "text": "Number 8: You must stop work when given a notice of noncompliance.",
+       "sel": ".clist .citem:nth-child(8)"
+      },
+      {
+       "t": 43.235,
+       "text": "Choose your five, then select Check.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s11_outro.mp3",
+     "dur": 13.5,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Nicely done. So remember: for a Friday signing, the deadline is midnight Tuesday, and a county can suspend work in that county, but licenses are the Board's. Now, which rule applies? Let's sort some situations.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s12",
@@ -619,7 +1649,104 @@ window.COURSE = {
    ],
    "correct": "Correct. Branch and own-behalf limits (8507, 8560, 8651); notice to the tenant and a new notice for a new product (8538); 5 business days for 65+ and the language of the sale (1689.6, 1689.7); county hearing and civil penalty (8617, 8620).",
    "wrong": "Not quite. Ask: is it about your license, the notice, the buyer's right to cancel, or what happens after a violation?",
-   "vo": "Now sort by rule. Eight situations, four rules. Drag each one where it belongs, then select Submit."
+   "vo": "Which rule applies? Sort each situation to the rule that covers it. Drag each item to the rule it belongs to, then select Submit. On a keyboard: select an item, then a box. There are four boxes. Box 1: License and branch. You'll find that in sections 8507, 8560 and 8651. Box 2: Pesticide notice. That's section 8538. Box 3: Right to cancel. The rule is in Civil Code sections 1689.6 and 1689.7. Box 4: Enforcement. That comes from sections 8617 and 8620. And the items: Quoting termite work on a Branch 2 license. A side job for cash. Tenant must get it before treatment. New product = new notice. Signed at home by a 70-year-old. Agreement in the language of the sale. 20 days to ask the commissioner for a hearing. Civil penalty in lieu of suspension. When they're all placed, select Submit. Nice work. You matched branch and own-behalf limits, tenant notices and new-product notices, and the right-to-cancel rules. Now let's put you in two cases that pull it all together.",
+   "vo_in": "Which rule applies? Sort each situation to the rule that covers it.",
+   "vo_out": "Nice work. You matched branch and own-behalf limits, tenant notices and new-product notices, and the right-to-cancel rules. Now let's put you in two cases that pull it all together.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s12_intro.mp3",
+     "dur": 59.714,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Which rule applies? Sort each situation to the rule that covers it.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.039,
+       "text": "Drag each item to the rule it belongs to, then select Submit. On a keyboard: select an item, then a box.",
+       "sel": ".instr"
+      },
+      {
+       "t": 10.669,
+       "text": "There are four boxes. Box 1: License and branch. You'll find that in sections 8507, 8560 and 8651.",
+       "sel": ".zones .zone:nth-child(1)"
+      },
+      {
+       "t": 20.208,
+       "text": "Box 2: Pesticide notice. That's section 8538.",
+       "sel": ".zones .zone:nth-child(2)"
+      },
+      {
+       "t": 24.65,
+       "text": "Box 3: Right to cancel. The rule is in Civil Code sections 1689.6 and 1689.7.",
+       "sel": ".zones .zone:nth-child(3)"
+      },
+      {
+       "t": 34.188,
+       "text": "Box 4: Enforcement. That comes from sections 8617 and 8620.",
+       "sel": ".zones .zone:nth-child(4)"
+      },
+      {
+       "t": 40.171,
+       "text": "And the items: Quoting termite work on a Branch 2 license.",
+       "sel": ".ditem[data-i=\"0\"]"
+      },
+      {
+       "t": 43.85,
+       "text": "A side job for cash.",
+       "sel": ".ditem[data-i=\"1\"]"
+      },
+      {
+       "t": 45.43,
+       "text": "Tenant must get it before treatment.",
+       "sel": ".ditem[data-i=\"2\"]"
+      },
+      {
+       "t": 47.259,
+       "text": "New product = new notice.",
+       "sel": ".ditem[data-i=\"3\"]"
+      },
+      {
+       "t": 49.19,
+       "text": "Signed at home by a 70-year-old.",
+       "sel": ".ditem[data-i=\"4\"]"
+      },
+      {
+       "t": 51.183,
+       "text": "Agreement in the language of the sale.",
+       "sel": ".ditem[data-i=\"5\"]"
+      },
+      {
+       "t": 53.144,
+       "text": "20 days to ask the commissioner for a hearing.",
+       "sel": ".ditem[data-i=\"6\"]"
+      },
+      {
+       "t": 55.562,
+       "text": "Civil penalty in lieu of suspension.",
+       "sel": ".ditem[data-i=\"7\"]"
+      },
+      {
+       "t": 57.652,
+       "text": "When they're all placed, select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s12_outro.mp3",
+     "dur": 10.311,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Nice work. You matched branch and own-behalf limits, tenant notices and new-product notices, and the right-to-cancel rules. Now let's put you in two cases that pull it all together.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s13",
@@ -648,7 +1775,69 @@ window.COURSE = {
     }
    ],
    "ticket": true,
-   "vo": "Case one brings several groups together. A fourplex, four sets of tenants, and a sale explained in Spanish. Then the owner asks about termites in the porch. What do you do?"
+   "vo": "Here's case 1: Tuesday at the fourplex. Read the job, then choose what you do. Here's the ticket. Job card, 4-unit building, owner Priya Shah, tenants in all units. You explained the plan in Spanish to the on-site manager, who signs a 12-month agreement today. Priya calls: 'While you're there, can you check the porch beams for termites?'. And there's a note for you: Branch 2 license, first treatment not yet scheduled. Here are your options. Option A: Sign the agreement in English, check the beams yourself, and start spraying today. Option B: Give the agreement and Notice of Cancellation in Spanish, deliver notices to Priya and every tenant before the first treatment, and refer the termite question to the QM. Option C: Get the agreement signed, then email Priya the notice and treat the units tomorrow. So the right call uses three rules at once: paperwork in the language of the sale, a notice to the owner and each tenant before the application, and termites referred, because they're Branch 3. Here's case 2.",
+   "vo_in": "Here's case 1: Tuesday at the fourplex.",
+   "vo_out": "So the right call uses three rules at once: paperwork in the language of the sale, a notice to the owner and each tenant before the application, and termites referred, because they're Branch 3. Here's case 2.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s13_intro.mp3",
+     "dur": 46.909,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's case 1: Tuesday at the fourplex.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 2.695,
+       "text": "Read the job, then choose what you do.",
+       "sel": ".instr"
+      },
+      {
+       "t": 4.834,
+       "text": "Here's the ticket. Job card, 4-unit building, owner Priya Shah, tenants in all units. You explained the plan in Spanish to the on-site manager, who signs a 12-month agreement today. Priya calls: 'While you're there, can you check the porch beams for termites?'.",
+       "sel": ".scene .bubble"
+      },
+      {
+       "t": 19.868,
+       "text": "And there's a note for you: Branch 2 license, first treatment not yet scheduled.",
+       "sel": ".sticky"
+      },
+      {
+       "t": 24.229,
+       "text": "Here are your options.",
+       "sel": null
+      },
+      {
+       "t": 25.415,
+       "text": "Option A: Sign the agreement in English, check the beams yourself, and start spraying today.",
+       "sel": ".choices button.choice:nth-of-type(1)"
+      },
+      {
+       "t": 30.786,
+       "text": "Option B: Give the agreement and Notice of Cancellation in Spanish, deliver notices to Priya and every tenant before the first treatment, and refer the termite question to the QM.",
+       "sel": ".choices button.choice:nth-of-type(2)"
+      },
+      {
+       "t": 41.315,
+       "text": "Option C: Get the agreement signed, then email Priya the notice and treat the units tomorrow.",
+       "sel": ".choices button.choice:nth-of-type(3)"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s13_outro.mp3",
+     "dur": 12.539,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So the right call uses three rules at once: paperwork in the language of the sale, a notice to the owner and each tenant before the application, and termites referred, because they're Branch 3. Here's case 2.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s14",
@@ -677,7 +1866,69 @@ window.COURSE = {
     }
    ],
    "ticket": true,
-   "vo": "Case two. A promise made at the door, a written complaint, and now a citation in the mail. What do you do?"
+   "vo": "Now, case 2: the complaint that became a citation. Read the timeline, then choose what you do. Here's the ticket. Timeline, customer Grace Kim. Oct, Grace signs a quarterly plan; your note says 'guaranteed ants gone forever'. Nov, she complains to the Board in writing. Mon 7 Dec, a citation arrives by certified mail: misleading statement, $500, order: sales-script training. And there's a note for you: Can we just fix the note?, office. Here are your options. Option A: Change your sales note to remove 'guaranteed' before anyone asks for it. Option B: Take the citation to your QM today; the company decides by 17 Dec on an informal conference (in writing) and keeps the 30-day hearing date in view; leave your note as it is. Option C: Ignore it, the customer has since renewed. So remember: request an informal conference in writing within 10 days of receipt, and a hearing within 30 days, and never change a record. One last warm-up before the real check: let's audit a service day.",
+   "vo_in": "Now, case 2: the complaint that became a citation.",
+   "vo_out": "So remember: request an informal conference in writing within 10 days of receipt, and a hearing within 30 days, and never change a record. One last warm-up before the real check: let's audit a service day.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s14_intro.mp3",
+     "dur": 51.374,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Now, case 2: the complaint that became a citation.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 3.496,
+       "text": "Read the timeline, then choose what you do.",
+       "sel": ".instr"
+      },
+      {
+       "t": 5.819,
+       "text": "Here's the ticket. Timeline, customer Grace Kim. Oct, Grace signs a quarterly plan; your note says 'guaranteed ants gone forever'. Nov, she complains to the Board in writing. Mon 7 Dec, a citation arrives by certified mail: misleading statement, $500, order: sales-script training.",
+       "sel": ".scene .bubble"
+      },
+      {
+       "t": 26.261,
+       "text": "And there's a note for you: Can we just fix the note?, office.",
+       "sel": ".sticky"
+      },
+      {
+       "t": 29.89,
+       "text": "Here are your options.",
+       "sel": null
+      },
+      {
+       "t": 31.077,
+       "text": "Option A: Change your sales note to remove 'guaranteed' before anyone asks for it.",
+       "sel": ".choices button.choice:nth-of-type(1)"
+      },
+      {
+       "t": 36.059,
+       "text": "Option B: Take the citation to your QM today; the company decides by 17 Dec on an informal conference (in writing) and keeps the 30-day hearing date in view; leave your note as it is.",
+       "sel": ".choices button.choice:nth-of-type(2)"
+      },
+      {
+       "t": 47.98,
+       "text": "Option C: Ignore it, the customer has since renewed.",
+       "sel": ".choices button.choice:nth-of-type(3)"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s14_outro.mp3",
+     "dur": 12.016,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: request an informal conference in writing within 10 days of receipt, and a hearing within 30 days, and never change a record. One last warm-up before the real check: let's audit a service day.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s15",
@@ -728,7 +1979,84 @@ window.COURSE = {
    "need": 4,
    "hint": "You found {found} of 4. Check each entry against a rule from a different group.",
    "reveal": "Four found. Misleading safety claim (8642, 1999.5) · no Notice of Cancellation on a home sale (1689.7) · new product without a new notice (8538(b)) · backdated record (16 CCR 1970; 8642).",
-   "vo": "One last practice before the check. A full service day, from four different groups. Find the four entries that break the law, and select Check."
+   "vo": "Let's audit a service day. Some of these entries break a rule. Select the 4 entries that break the law, then select Check. Here's the sheet: Field representative log, Tuesday. 8:00: Notices emailed Monday to owner and tenant at 22 Elm St; treatment today. 9:30: Told a new customer the gel bait is 'completely harmless to kids and pets'. 11:00: Signed a $300 plan at a customer's home; no Notice of Cancellation, 'we're out of forms'. 1:00: Luis switched products on a monthly account; no new notice sent. 2:30: Referred a termite question to the QM for a Branch 3 inspection. 3:45: Backdated yesterday's application record to match the invoice. 5:00: Logged a customer complaint and told the QM. Select the four you think break a rule, then select Check. Good eye. The big lessons: no misleading safety claims, a Notice of Cancellation on every home sale, a new notice for a new product, and no backdated records. You're ready for the Module 1 check.",
+   "vo_in": "Let's audit a service day. Some of these entries break a rule.",
+   "vo_out": "Good eye. The big lessons: no misleading safety claims, a Notice of Cancellation on every home sale, a new notice for a new product, and no backdated records. You're ready for the Module 1 check.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s15_intro.mp3",
+     "dur": 48.042,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Let's audit a service day. Some of these entries break a rule.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 3.488,
+       "text": "Select the 4 entries that break the law, then select Check.",
+       "sel": ".instr"
+      },
+      {
+       "t": 6.958,
+       "text": "Here's the sheet: Field representative log, Tuesday.",
+       "sel": ".shead"
+      },
+      {
+       "t": 10.167,
+       "text": "8:00: Notices emailed Monday to owner and tenant at 22 Elm St; treatment today.",
+       "sel": ".srows .srow:nth-child(1)"
+      },
+      {
+       "t": 16.312,
+       "text": "9:30: Told a new customer the gel bait is 'completely harmless to kids and pets'.",
+       "sel": ".srows .srow:nth-child(2)"
+      },
+      {
+       "t": 21.329,
+       "text": "11:00: Signed a $300 plan at a customer's home; no Notice of Cancellation, 'we're out of forms'.",
+       "sel": ".srows .srow:nth-child(3)"
+      },
+      {
+       "t": 27.86,
+       "text": "1:00: Luis switched products on a monthly account; no new notice sent.",
+       "sel": ".srows .srow:nth-child(4)"
+      },
+      {
+       "t": 32.267,
+       "text": "2:30: Referred a termite question to the QM for a Branch 3 inspection.",
+       "sel": ".srows .srow:nth-child(5)"
+      },
+      {
+       "t": 36.829,
+       "text": "3:45: Backdated yesterday's application record to match the invoice.",
+       "sel": ".srows .srow:nth-child(6)"
+      },
+      {
+       "t": 41.487,
+       "text": "5:00: Logged a customer complaint and told the QM.",
+       "sel": ".srows .srow:nth-child(7)"
+      },
+      {
+       "t": 45.045,
+       "text": "Select the four you think break a rule, then select Check.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s15_outro.mp3",
+     "dur": 12.017,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Good eye. The big lessons: no misleading safety claims, a Notice of Cancellation on every home sale, a new notice for a new product, and no backdated records. You're ready for the Module 1 check.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s16",
@@ -744,7 +2072,54 @@ window.COURSE = {
     "No time limit",
     "2 attempts – a fresh draw each time"
    ],
-   "vo": "Now the scored check. Fifteen questions, drawn from all five groups, and a fresh draw if you try again. You need twelve out of fifteen. No time limit, two attempts, and your map comes with your results. Select Begin when you're ready."
+   "vo": "Okay, it's time for your Module 1 check. 15 questions drawn from all five groups. Your map follows your results. 15 questions: A 3, B 1, C 3, D 3, E 5. Pass mark 80% (12 of 15). No time limit. 2 attempts, a fresh draw each time. Take your time. When you're ready, start the check.",
+   "vo_in": "Okay, it's time for your Module 1 check.",
+   "vo_out": "Take your time. When you're ready, start the check.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s16_intro.mp3",
+     "dur": 22.023,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Okay, it's time for your Module 1 check.",
+       "sel": ".hero-card h1, .hero-card .brandpill"
+      },
+      {
+       "t": 2.619,
+       "text": "15 questions drawn from all five groups. Your map follows your results.",
+       "sel": ".hero-card .sub"
+      },
+      {
+       "t": 7.023,
+       "text": "15 questions: A 3, B 1, C 3, D 3, E 5.",
+       "sel": ".rules li:nth-child(1)"
+      },
+      {
+       "t": 13.016,
+       "text": "Pass mark 80% (12 of 15).",
+       "sel": ".rules li:nth-child(2)"
+      },
+      {
+       "t": 15.665,
+       "text": "No time limit.",
+       "sel": ".rules li:nth-child(3)"
+      },
+      {
+       "t": 16.764,
+       "text": "2 attempts, a fresh draw each time.",
+       "sel": ".rules li:nth-child(4)"
+      },
+      {
+       "t": 19.062,
+       "text": "Take your time. When you're ready, start the check.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s17",
@@ -753,7 +2128,29 @@ window.COURSE = {
    "pose": "think",
    "topic": "MODULE CHECK",
    "title": "Module 1 check",
-   "vo": "Answer each question, then select Submit. Your map appears with your results: green means on track, amber means revisit those lessons."
+   "vo": "Here's your Module 1 check. Read each question carefully, and pick your best answer. Good luck. You've got this.",
+   "vo_in": "Here's your Module 1 check. Read each question carefully, and pick your best answer.",
+   "vo_out": "Good luck. You've got this.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s17_intro.mp3",
+     "dur": 6.643,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's your Module 1 check. Read each question carefully, and pick your best answer.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.738,
+       "text": "Good luck. You've got this.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s18",
@@ -787,7 +2184,69 @@ window.COURSE = {
    "next": "Next: Module 2",
    "pdf": "resources/FR-M01-L15_Module1_Quick_Reference.pdf",
    "pdfLabel": "Download the Module 1 Quick Reference (PDF)",
-   "vo": "That's Module 1. You know your role, and its limits. You know the rules and the records. The notices and the right to cancel. Contracts and honest claims. And how enforcement works, and what to do when it reaches you. Download the quick reference, and I'll see you in Module 2."
+   "vo": "Well done getting through the Module 1 check. Let's wrap up with your Module 1 quick reference. Here's what to remember. A · Role and license. Secure work, inspect, identify, apply and bid on behalf of a registered company, never on your own. Your branch only. B · Board rules in practice. Record each application; keep records 3 years; never falsify. C · Notices and disclosures. Notice to owner and tenant before a Branch 2 application; caution statement word for word; new pesticide = new notice. Home sale: 3 business days to cancel, 5 if 65+. D · Contracts and advertising. Complete work for the contract price. No departures without owner consent. No false statements. E · Enforcement. Board, county, DPR, courts. Complaint within 2 years (4 for fraud). Citation: conference request in 10 days. County hearing: 20 days. Your lesson check score shows here too. Next: Module 2. And select \"Download the Module 1 Quick Reference\" to keep the PDF handy on the job. That's it for Module 1. You've covered the laws and regulations every California field rep needs. Next up is Module 2. See you there.",
+   "vo_in": "Well done getting through the Module 1 check. Let's wrap up with your Module 1 quick reference. Here's what to remember.",
+   "vo_out": "That's it for Module 1. You've covered the laws and regulations every California field rep needs. Next up is Module 2. See you there.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s18_intro.mp3",
+     "dur": 73.903,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Well done getting through the Module 1 check. Let's wrap up with your Module 1 quick reference. Here's what to remember.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 6.375,
+       "text": "A · Role and license. Secure work, inspect, identify, apply and bid on behalf of a registered company, never on your own. Your branch only.",
+       "sel": ".take li:nth-child(1)"
+      },
+      {
+       "t": 16.173,
+       "text": "B · Board rules in practice. Record each application; keep records 3 years; never falsify.",
+       "sel": ".take li:nth-child(2)"
+      },
+      {
+       "t": 22.316,
+       "text": "C · Notices and disclosures. Notice to owner and tenant before a Branch 2 application; caution statement word for word; new pesticide = new notice. Home sale: 3 business days to cancel, 5 if 65+.",
+       "sel": ".take li:nth-child(3)"
+      },
+      {
+       "t": 36.921,
+       "text": "D · Contracts and advertising. Complete work for the contract price. No departures without owner consent. No false statements.",
+       "sel": ".take li:nth-child(4)"
+      },
+      {
+       "t": 45.072,
+       "text": "E · Enforcement. Board, county, DPR, courts. Complaint within 2 years (4 for fraud). Citation: conference request in 10 days. County hearing: 20 days.",
+       "sel": ".take li:nth-child(5)"
+      },
+      {
+       "t": 57.039,
+       "text": "Your lesson check score shows here too.",
+       "sel": ".scorechip"
+      },
+      {
+       "t": 59.001,
+       "text": "Next: Module 2.",
+       "sel": ".nextchip"
+      },
+      {
+       "t": 60.583,
+       "text": "And select \"Download the Module 1 Quick Reference\" to keep the PDF handy on the job.",
+       "sel": ".lbtns"
+      },
+      {
+       "t": 65.749,
+       "text": "That's it for Module 1. You've covered the laws and regulations every California field rep needs. Next up is Module 2. See you there.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   }
  ],
  "questions": [

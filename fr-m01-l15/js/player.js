@@ -52,9 +52,10 @@
   function unbits(s, a) { for (var i = 0; i < a.length && i < s.length; i++) a[i] = s[i] === "1"; }
   function save() {
     var q = st.quiz;
-    var data = { c: st.cur, v: bits(st.visited), d: bits(st.done), q: { a: q.attempts, b: q.best, l: q.last, p: q.passed ? 1 : 0 } };
+    var u = {}; SL.forEach(function (x) { var o = st.ss[x.id]; if (o && o.fin) u[x.id] = o.fin; });
+    var data = { c: st.cur, v: bits(st.visited), d: bits(st.done), q: { a: q.attempts, b: q.best, l: q.last, p: q.passed ? 1 : 0 }, u: u };
     var s = JSON.stringify(data);
-    if (s.length > 4000) s = JSON.stringify({ c: st.cur, v: bits(st.visited), d: bits(st.done) });
+    if (s.length > 4000) s = JSON.stringify({ c: st.cur, v: bits(st.visited), d: bits(st.done), u: u });
     SCORM.set("cmi.suspend_data", s);
     SCORM.set("cmi.core.lesson_location", String(st.cur));
     SCORM.commit();
@@ -65,6 +66,7 @@
     try {
       var d = JSON.parse(s);
       unbits(d.v || "", st.visited); unbits(d.d || "", st.done);
+      if (d.u) for (var uk in d.u) { (st.ss[uk] = st.ss[uk] || {}).fin = d.u[uk]; }
       if (d.q) { st.quiz.attempts = d.q.a || 0; st.quiz.best = d.q.b == null ? -1 : d.q.b; st.quiz.last = d.q.l == null ? -1 : d.q.l; st.quiz.passed = !!d.q.p; if (st.quiz.attempts > 0) st.quiz.status = "results"; }
       return typeof d.c === "number" ? d.c : null;
     } catch (e) { return null; }
@@ -81,39 +83,111 @@
     stage.dataset.scale = s;
   }
 
-  /* ---------- audio ---------- */
-  function stopAudio() { if (audio) { audio.pause(); audio.onended = null; audio = null; } updatePlay(); }
-  function startAudio(slide) {
-    stopAudio();
-    var a = new Audio("assets/audio/" + slide.id + ".mp3");
-    a.preload = "auto";
-    audio = a;
-    a.onended = function () { onTimelineEnd(); updatePlay(); };
-    a.onerror = function () { setTimeout(onTimelineEnd, 800); };
-    a.ontimeupdate = a.onloadedmetadata = a.ondurationchange = function () { if (audio === a) paintSeek(a); };
-    a.volume = vol;
+  /* ---------- VO timeline engine (v3): cue-driven reveals, captions = spoken text, locked items ---------- */
+  var clip = null, lastClip = null, reached = {}, allOpen = false, flow = { introDone: false, pendingOutro: false, outroPlaying: false, slide: -1 };
+  window.__capLog = [];
+  function speed() { try { var v = parseFloat(localStorage.getItem("pa_vospeed")); return v > 0 ? v : 1; } catch (e) { return 1; } }
+  function stopAudio() { if (clip) { if (clip.a) { clip.a.pause(); clip.a.removeAttribute("src"); } clip = null; } updatePlay(); }
+  function attachAudio(c) {
+    if (!(audioOn && userGestured && speed() === 1) || !c.c.src) return;
+    var a = new Audio(c.c.src); a.preload = "auto"; a.volume = vol; c.a = a;
+    try { if (c.t > 0) a.currentTime = c.t; } catch (e) {}
     a.onplay = a.onpause = updatePlay;
-    a.muted = !audioOn;
-    if (userGestured) { var p = a.play(); if (p && p.catch) p.catch(function () { setTimeout(onTimelineEnd, 800); }); }
-    else setTimeout(onTimelineEnd, 800);
-    if (!audioOn) setTimeout(onTimelineEnd, 1500);
+    var p = a.play(); if (p && p.catch) p.catch(function () { if (c.a === a) { c.a = null; c.last = performance.now(); } });
   }
-  function paintSeek(a) {
+  function playClip(cd, onend, id, keep) {
+    stopAudio();
+    if (!cd || !cd.dur) { if (onend) setTimeout(onend, 0); return; }
+    if (!keep) (cd.cues || []).forEach(function (q) { if (q.sel) reached[q.sel] = false; });
+    clip = { c: cd, t: 0, playing: true, a: null, last: performance.now(), onend: onend, id: id, done: false, ci: -1 };
+    lastClip = { cd: cd, id: id };
+    attachAudio(clip);
+    tick(); updatePlay();
+  }
+  function curCue(c) { var k = -1; (c.c.cues || []).forEach(function (q, n) { if (q.t <= c.t + 0.03) k = n; }); return k; }
+  function tick() {
+    var c = clip; if (!c) return;
+    var d = c.c.dur;
+    if (c.a) { if (c.a.ended) c.t = d; else if (!c.a.seeking) c.t = Math.min(d, c.a.currentTime); }
+    else if (c.playing && !c.done) { var n = performance.now(); c.t = Math.min(d, c.t + (n - c.last) / 1000 * speed()); c.last = n; }
+    var ch = false;
+    (c.c.cues || []).forEach(function (q) { if (q.sel && q.t <= c.t + 0.03 && reached[q.sel] === false) { reached[q.sel] = true; ch = true; } });
+    var k = curCue(c);
+    if (k !== c.ci) { c.ci = k; var tx = k >= 0 ? c.c.cues[k].text : ""; $("captions").textContent = tx; if (tx) window.__capLog.push({ s: SL[st.cur].id, c: c.id, k: k, text: tx }); if (window.__capLog.length > 3000) window.__capLog.splice(0, 1000); }
+    if (ch) applyCues();
+    paintSeek();
+    if (c.t >= d - 0.03 && !c.done) { c.done = true; c.playing = false; if (c.a) c.a.pause(); updatePlay(); var f = c.onend; c.onend = null; if (f) f(); }
+  }
+  setInterval(tick, 50);
+  function seekTo(t) { var c = clip; if (!c) return; c.t = Math.max(0, Math.min(c.c.dur, t)); c.last = performance.now(); if (c.a) { try { c.a.currentTime = c.t; } catch (e) {} } if (c.done && c.t < c.c.dur - 0.05) { c.done = false; c.playing = false; } tick(); }
+  function togglePlay() {
+    userGestured = true;
+    if (!clip || clip.done) { if (lastClip) playClip(lastClip.cd, null, lastClip.id, true); return; }
+    var c = clip;
+    if (c.a) { if (c.a.paused) { c.a.play().catch(function () {}); c.playing = true; } else { c.a.pause(); c.playing = false; } }
+    else { c.playing = !c.playing; c.last = performance.now(); if (c.playing) attachAudio(c); }
+    updatePlay();
+  }
+  function replay() { userGestured = true; var c = clip; if (!c) { if (lastClip) playClip(lastClip.cd, null, lastClip.id, true); return; } c.done = false; c.playing = true; c.t = 0; c.last = performance.now(); if (c.a) { c.a.currentTime = 0; c.a.play().catch(function () {}); } else attachAudio(c); updatePlay(); }
+  function paintSeek() {
     var sk = $("seek"); if (!sk) return;
-    var d = a && a.duration && isFinite(a.duration) ? a.duration : 0, t = a ? a.currentTime : 0;
+    var c = clip, d = c ? c.c.dur : 0, t = c ? c.t : 0;
     var v = d ? Math.round(t / d * 1000) : 0;
-    if (document.activeElement !== sk || !sk._drag) sk.value = v;
+    if (!sk._drag) sk.value = v;
     sk.style.setProperty("--p", (v / 10) + "%");
     $("time").textContent = tfmt(t) + " / " + tfmt(d);
     sk.setAttribute("aria-valuetext", tfmt(t) + " of " + tfmt(d));
   }
   function tfmt(t) { t = Math.floor(t || 0); return Math.floor(t / 60) + ":" + ("0" + (t % 60)).slice(-2); }
-  function updatePlay() { var b = $("btnPlay"); if (!b) return; var playing = audio && !audio.paused; b.innerHTML = svg(playing ? "pause" : "play"); b.setAttribute("aria-label", playing ? "Pause narration" : "Play narration"); }
+  function updatePlay() { var b = $("btnPlay"); if (!b) return; var playing = !!(clip && !clip.done && (clip.a ? !clip.a.paused : clip.playing)); b.innerHTML = svg(playing ? "pause" : "play"); b.setAttribute("aria-label", playing ? "Pause narration" : "Play narration"); }
   var PASSIVE = { title: 1, objectives: 1, quizintro: 1, summary: 1 };
-  function onTimelineEnd() { var s = SL[st.cur]; if (PASSIVE[s.type]) complete(st.cur); }
+  function selsOf(s) { if (s._sels) return s._sels; var a = [], cl = s.clips || {}; [cl.intro].concat(cl.items || [], [cl.outro]).forEach(function (cd) { ((cd && cd.cues) || []).forEach(function (q) { if (q.sel && a.indexOf(q.sel) < 0) a.push(q.sel); }); }); return (s._sels = a); }
+  function applyCues() {
+    var host = $("slide"); if (!host) return; var s = SL[st.cur];
+    selsOf(s).forEach(function (sel) { var v = (allOpen || reached[sel] !== false) ? "1" : "0"; try { host.querySelectorAll(sel).forEach(function (e) { if (e.getAttribute("data-cv") !== v) e.setAttribute("data-cv", v); }); } catch (e) {} });
+    paintLocks();
+  }
+  function nItems(s) { return (s.tabs || s.tiles || s.steps || s.points || (s.type === "flip" ? s.cards : null) || []).length; }
+  function canOpen(s, i) { return allOpen || !!st.done[st.cur] || (flow.introDone && i <= (ss(s).fin || 0)); }
+  function paintLocks() {
+    var host = $("slide"); if (!host) return; var s = SL[st.cur];
+    host.querySelectorAll("[data-gi]").forEach(function (b) {
+      var lk = !canOpen(s, +b.getAttribute("data-gi"));
+      if (b.disabled !== lk) b.disabled = lk;
+      b.classList.toggle("locked", lk); b.setAttribute("aria-disabled", lk ? "true" : "false");
+      var badge = b.querySelector(":scope > .lk");
+      if (lk && !badge) b.appendChild(el("span", { class: "lk", "aria-hidden": "true" }, svg("lock")));
+      else if (!lk && badge) badge.remove();
+    });
+  }
+  function playItem(s, i, cb) {
+    var cur = st.cur, cl = s.clips && s.clips.items && s.clips.items[i];
+    playClip(cl, function () {
+      if (st.cur !== cur) return; var state = ss(s);
+      if ((state.fin || 0) === i) { state.fin = i + 1; save(); }
+      if (cb) cb(); paintLocks();
+      if ((state.fin || 0) >= nItems(s)) complete(cur);
+    }, "item" + i);
+  }
+  function startSlideFlow(i) {
+    var s = SL[i];
+    playClip(s.clips && s.clips.intro, function () { if (st.cur !== i) return; flow.introDone = true; if (PASSIVE[s.type]) markDone(i); paintLocks(); }, "intro", allOpen);
+  }
+  function startOutro(i) {
+    if (!flow.pendingOutro || st.cur !== i || flow.slide !== i) return;
+    flow.pendingOutro = false; flow.outroPlaying = true;
+    playClip(SL[i].clips.outro, function () { flow.outroPlaying = false; if (st.cur === i) markDone(i); }, "outro");
+  }
 
   /* ---------- navigation ---------- */
-  function complete(i) { if (!st.done[i]) { st.done[i] = true; save(); } refreshNav(); }
+  function markDone(i) { if (!st.done[i]) { st.done[i] = true; save(); } refreshNav(); paintLocks(); }
+  function complete(i) {
+    var s = SL[i];
+    if (st.done[i] || PASSIVE[s.type] || s.type === "quiz" || !(s.clips && s.clips.outro)) { markDone(i); return; }
+    if (flow.slide !== i || flow.pendingOutro || flow.outroPlaying) return;
+    flow.pendingOutro = true;
+    setTimeout(function () { if (!$("layer").classList.contains("show")) startOutro(i); }, 0);
+  }
   function refreshNav() {
     var i = st.cur;
     $("btnPrev").disabled = i === 0;
@@ -128,20 +202,24 @@
     $("count").textContent = "Slide " + (i + 1) + " of " + N;
     var pe = $("pct"); if (pe) pe.textContent = Math.round(dn / N * 100) + "% complete";
     var items = $("menuList").querySelectorAll("button");
-    items.forEach(function (b, k) { b.disabled = !(st.visited[k] || k === i); b.classList.toggle("cur", k === i); b.classList.toggle("ok", st.done[k]); if (k === i) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
+    items.forEach(function (b, k) { b.disabled = !(st.done[k] || k === i); b.classList.toggle("locked", b.disabled); b.title = b.disabled ? "Locked: complete the slides before this one" : ""; b.classList.toggle("cur", k === i); b.classList.toggle("ok", st.done[k]); if (k === i) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
   }
   function go(i) {
     if (i < 0 || i >= N) return;
     closeLayer(true);
+    stopAudio();
     st.cur = i; st.visited[i] = true;
     var s = SL[i];
+    allOpen = !!st.done[i];
     if (s.type === "title") st.done[i] = true;
-    render(s);
+    reached = {}; selsOf(s).forEach(function (q) { reached[q] = allOpen; });
+    flow = { introDone: allOpen, pendingOutro: false, outroPlaying: false, slide: i };
+    render(s); applyCues();
     $("slideTitle").textContent = s.menu;
-    $("captions").textContent = s.vo || ""; fit();
-    paintSeek(null);
+    $("captions").textContent = ""; fit();
+    paintSeek();
     save(); refreshNav();
-    startAudio(s);
+    startSlideFlow(i);
     var h = document.querySelector("#slide .focus-target"); if (h) h.focus({ preventScroll: true });
   }
   function next() { if (st.done[st.cur] && st.cur < N - 1) go(st.cur + 1); }
@@ -176,6 +254,7 @@
     L.className = "layer"; L.innerHTML = "";
     var s = SL[st.cur]; setPose(s.pose === "explain" ? "explain" : s.pose);
     if (!silent && layerReturn && document.body.contains(layerReturn)) { try { layerReturn.focus(); } catch (e) {} }
+    if (flow.pendingOutro) { var ci = st.cur; setTimeout(function () { if (!$("layer").classList.contains("show")) startOutro(ci); }, 0); }
   }
 
   /* ---------- slide renderers ---------- */
@@ -227,12 +306,14 @@
     var detail = el("div", { class: "detail", "aria-live": "polite" });
     var cnt = el("div");
     function update() {
-      var n = Object.keys(state.seen).length;
+      var n = Math.min(state.fin || 0, items.length);
       cnt.innerHTML = counter(n, items.length, word);
-      if (n === items.length) { complete(st.cur); if (extra) extra.classList.add("show"); }
+      if ((n === items.length || st.done[st.cur]) && extra) extra.classList.add("show");
     }
     items.forEach(function (it, i) {
-      var b = el("button", { class: "rbtn" + (state.seen[i] ? " visited" : "") + (it.amber ? " amber" : ""), "aria-pressed": "false", onclick: function () {
+      var b = el("button", { class: "rbtn" + (state.seen[i] ? " visited" : "") + (it.amber ? " amber" : ""), "data-gi": i, "aria-pressed": "false", onclick: function () {
+        if (!canOpen(s, i)) return;
+        playItem(s, i, update);
         row.querySelectorAll(".rbtn").forEach(function (x) { x.classList.remove("sel"); x.setAttribute("aria-pressed", "false"); });
         b.classList.add("sel", "visited"); b.setAttribute("aria-pressed", "true");
         state.seen[i] = 1; state.last = i;
@@ -276,9 +357,10 @@
     var g = el("div", { class: "fgrid" });
     var note = el("p", { class: "notebar" }, "<b>Note:</b> " + esc(s.note) + " " + chips(s.noteChips));
     var cnt = el("div");
-    function update() { var n = Object.keys(state.f).length; cnt.innerHTML = counter(n, s.cards.length, "turned"); if (n === s.cards.length) { note.classList.add("show"); complete(st.cur); } }
+    function update() { var n = Math.min(state.fin || 0, s.cards.length); cnt.innerHTML = counter(n, s.cards.length, "turned"); if (n === s.cards.length || st.done[st.cur]) note.classList.add("show"); }
     s.cards.forEach(function (k, i) {
-      var b = el("button", { class: "fcard" + (state.f[i] ? " flipped" : ""), "aria-pressed": state.f[i] ? "true" : "false", onclick: function () {
+      var b = el("button", { class: "fcard" + (state.f[i] ? " flipped" : ""), "data-gi": i, "aria-pressed": state.f[i] ? "true" : "false", onclick: function () {
+        if (!canOpen(s, i)) return; playItem(s, i, update);
         var on = !b.classList.contains("flipped"); b.classList.toggle("flipped", on); b.setAttribute("aria-pressed", on ? "true" : "false");
         state.f[i] = 1; update();
       } }, '<span class="face front">' + svg(k.icon) + "<b>" + esc(k.front) + '</b><small>Select to turn over</small></span><span class="face back"><b>' + esc(k.front) + "</b><span>" + esc(k.back) + '</span><span class="chips">' + chips(k.chips) + "</span></span>");
@@ -464,7 +546,7 @@
     s.choices.forEach(function (ch, i) {
       var b = el("button", { class: "choice" + (state.v[i] ? " visited" : ""), onclick: function () {
         state.v[i] = 1; b.classList.add("visited");
-        if (ch.best) { complete(st.cur); showLayer({ kind: "correct", title: "Path " + "ABC"[i] + " – right call", html: "<p>" + esc(ch.fb.replace(/^Path [ABC] – right call\. /, "")) + "</p>", buttons: [{ label: "Continue", action: function () { next(); } }] }); }
+        if (ch.best) { complete(st.cur); showLayer({ kind: "correct", title: "Path " + "ABC"[i] + " – right call", html: "<p>" + esc(ch.fb.replace(/^Path [ABC] – right call\. /, "")) + "</p>", buttons: [{ label: "Continue" }] }); }
         else showLayer({ kind: "wrong", title: ch.fb.split(". ")[0], html: "<p>" + esc(ch.fb.split(". ").slice(1).join(". ")) + "</p>", buttons: [{ label: "Try another path" }] });
       } }, '<span class="ol">' + "ABC"[i] + "</span><span>" + esc(ch.t) + "</span>");
       right.appendChild(b);
@@ -622,7 +704,7 @@
       '<header class="topbar"><button id="btnMenu" class="ib" aria-label="Open menu" aria-expanded="false" aria-controls="menu">' + svg("menu") + '</button>' +
       '<span class="logo"><span class="lmark">' + svg("leaf") + '</span> Pest Academy</span><span class="ctitle">' + esc(C.title) + '</span><span class="sep" aria-hidden="true">›</span><span id="slideTitle" class="stitle2"></span>' +
       '<span id="pct" class="pct"></span><span class="mode" id="mode"></span></header>' +
-      '<nav id="menu" class="menu" aria-label="Lesson menu" hidden><h2>Lesson menu</h2><p class="mhelp">You can revisit slides you have viewed.</p><ol id="menuList"></ol></nav>' +
+      '<nav id="menu" class="menu" aria-label="Lesson menu" hidden><h2>Lesson menu</h2><p class="mhelp">You can revisit slides you have completed. Later slides unlock as you finish each one.</p><ol id="menuList"></ol></nav>' +
       '<main id="stageWrap"><div id="stage" role="region" aria-label="Slide"><div id="slide"></div><div id="layer" class="layer" aria-live="polite"></div></div></main>' +
       '<div id="captions" class="captions" aria-live="off"></div>' +
       '<footer class="controls" aria-label="Player controls">' +
@@ -642,24 +724,25 @@
       '</div>' +
       '</footer><div id="live" class="sr" aria-live="polite"></div></div>';
     var ml = $("menuList");
-    SL.forEach(function (s, i) { var li = el("li"); li.appendChild(el("button", { onclick: function () { toggleMenu(false); go(i); } }, '<span class="mn">' + (i + 1) + "</span>" + esc(s.menu))); ml.appendChild(li); });
+    SL.forEach(function (s, i) { var li = el("li"); li.appendChild(el("button", { onclick: function () { if (this.disabled || !(st.done[i] || i === st.cur)) return; toggleMenu(false); go(i); } }, '<span class="mn">' + (i + 1) + "</span>" + esc(s.menu) + '<span class="lki" aria-hidden="true">' + svg("lock") + "</span>")); ml.appendChild(li); });
     $("btnMenu").onclick = function () { toggleMenu(); };
     $("btnMenu2").onclick = function () { toggleMenu(); };
-    $("vol").oninput = function () { vol = this.value / 100; if (audio) audio.volume = vol; if (vol > 0 && !audioOn) $("btnMute").click(); };
+    $("vol").oninput = function () { vol = this.value / 100; if (clip && clip.a) clip.a.volume = vol; if (vol > 0 && !audioOn) $("btnMute").click(); };
     $("btnPrev").onclick = prev; $("btnNext").onclick = next;
-    $("btnPlay").onclick = function () { userGestured = true; if (!audio) return startAudio(SL[st.cur]); if (audio.paused) audio.play().catch(function () {}); else audio.pause(); };
-    $("btnReplay").onclick = function () { userGestured = true; if (audio) { audio.currentTime = 0; audio.play().catch(function () {}); } };
-    $("seek").oninput = function () { if (audio && audio.duration) { audio.currentTime = this.value / 1000 * audio.duration; paintSeek(audio); } };
+    $("btnPlay").onclick = togglePlay;
+    $("btnReplay").onclick = replay;
+    $("seek").oninput = function () { if (clip) seekTo(this.value / 1000 * clip.c.dur); };
     $("seek").addEventListener("keydown", function (e) {
-      if (!audio || !audio.duration) return;
+      if (!clip) return;
       var d = { ArrowRight: 5, ArrowUp: 5, ArrowLeft: -5, ArrowDown: -5, PageUp: 15, PageDown: -15 }[e.key];
-      if (e.key === "Home") audio.currentTime = 0; else if (e.key === "End") audio.currentTime = Math.max(0, audio.duration - 0.2); else if (d) audio.currentTime = Math.min(audio.duration, Math.max(0, audio.currentTime + d)); else return;
-      e.preventDefault(); paintSeek(audio);
+      if (e.key === "Home") seekTo(0); else if (e.key === "End") seekTo(clip.c.dur - 0.2); else if (d) seekTo(clip.t + d); else return;
+      e.preventDefault();
     });
-    $("btnMute").onclick = function () { audioOn = !audioOn; if (audio) audio.muted = !audioOn; this.innerHTML = svg(audioOn ? "vol" : "mute"); this.setAttribute("aria-pressed", audioOn ? "false" : "true"); this.setAttribute("aria-label", audioOn ? "Mute narration" : "Unmute narration"); if (!audioOn) setTimeout(onTimelineEnd, 300); };
+    $("btnMute").onclick = function () { audioOn = !audioOn; if (clip) { if (!audioOn && clip.a) { clip.t = clip.a.currentTime; clip.a.pause(); clip.a.removeAttribute("src"); clip.a = null; clip.last = performance.now(); } else if (audioOn && !clip.a && clip.playing && !clip.done) attachAudio(clip); } this.innerHTML = svg(audioOn ? "vol" : "mute"); this.setAttribute("aria-pressed", audioOn ? "false" : "true"); this.setAttribute("aria-label", audioOn ? "Mute narration" : "Unmute narration"); };
     $("btnCC").onclick = function () { ccOn = !ccOn; this.classList.toggle("on", ccOn); this.setAttribute("aria-pressed", ccOn ? "true" : "false"); $("captions").hidden = !ccOn; fit(); };
     document.addEventListener("pointerdown", function () { userGestured = true; }, { once: true });
     document.addEventListener("keydown", function (e) { userGestured = true; if (e.key === "Escape") { if (!$("menu").hidden) toggleMenu(false); } });
+    if (window.MutationObserver) new MutationObserver(function () { applyCues(); }).observe($("slide"), { childList: true, subtree: true });
     window.addEventListener("resize", fit);
     if (window.ResizeObserver) new ResizeObserver(function () { fit(); }).observe($("stageWrap"));
   }
@@ -675,7 +758,7 @@
       showLayer({ kind: "info", title: "Welcome back", html: "<p>Would you like to resume where you left off (slide " + (resumeAt + 1) + ": " + esc(SL[resumeAt].menu) + ")?</p>", buttons: [{ label: "Resume", action: function () { userGestured = true; go(resumeAt); } }, { label: "Start over", cls: "ghost", action: function () { userGestured = true; } }] });
     } else go(0);
   }
-  window.PLAYER_API = { R: R, el: el, esc: esc, chips: chips, svg: svg, ICON: ICON, base: base, ss: ss, complete: complete, showLayer: showLayer, closeLayer: closeLayer, setPose: setPose, next: next, go: go, st: st, IMG: IMG, PHOTO: PHOTO, counter: counter, revealSet: revealSet, shuffle: shuffle, $: $, C: C };
-  window.PLAYER = { go: go, next: next, prev: prev, state: st, slides: SL, complete: complete, getAudio: function () { return audio; } };
+  window.PLAYER_API = { R: R, el: el, esc: esc, chips: chips, svg: svg, ICON: ICON, base: base, ss: ss, complete: complete, showLayer: showLayer, closeLayer: closeLayer, setPose: setPose, next: next, go: go, st: st, IMG: IMG, PHOTO: PHOTO, counter: counter, revealSet: revealSet, shuffle: shuffle, $: $, C: C, canOpen: canOpen, playItem: playItem };
+  window.PLAYER = { go: go, next: next, prev: prev, state: st, slides: SL, complete: complete, getAudio: function () { return clip && clip.a; }, vo: function () { var c = clip; return { id: c ? c.id : null, t: c ? c.t : 0, dur: c ? c.c.dur : 0, cue: c ? c.ci : -1, cues: c ? c.c.cues : [], caption: $("captions").textContent, playing: !!(c && !c.done && (c.a ? !c.a.paused : c.playing)), idle: !c || c.done, introDone: flow.introDone, outro: flow.outroPlaying || flow.pendingOutro, fin: (st.ss[SL[st.cur].id] || {}).fin || 0, allOpen: allOpen }; }, voSeek: seekTo, togglePlay: togglePlay };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
