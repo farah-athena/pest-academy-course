@@ -1951,14 +1951,14 @@ window.COURSE = {
    "chat": true,
    "channel": "text",
    "initials": "L",
-   "vo": "It's Monday, 7:05 am, and one of your applicators has heard about a rule change. Read the message, then choose your reply. Luis (applicator) texts you: \"Heard at the supply store there's a new Board rule on application records. Do we start the new way today?.\" Here are your options. Option A: Yes, start today, rules apply as soon as you hear about them. Option B: Not yet. Keep following the current rule. I'll check the official text and effective date with our QM, and we'll brief everyone before anything changes. Option C: Ignore it, rules only matter at license renewal. So the right move is to check the official source and the effective date, keep your current records complete, and change procedures before the new rule takes effect. Here's one more situation, this time at a team meeting.",
+   "vo": "It's Monday, 7:05 am, and one of your applicators has heard about a rule change. Read the message, then choose your reply. Luis (applicator) texts you: \"Heard at the supply store there's a new Board rule on application records. Do we start the new way today?\" Here are your options. Option A: Yes, start today, rules apply as soon as you hear about them. Option B: Not yet. Keep following the current rule. I'll check the official text and effective date with our QM, and we'll brief everyone before anything changes. Option C: Ignore it, rules only matter at license renewal. So the right move is to check the official source and the effective date, keep your current records complete, and change procedures before the new rule takes effect. Here's one more situation, this time at a team meeting.",
    "vo_in": "It's Monday, 7:05 am, and one of your applicators has heard about a rule change.",
    "vo_out": "So the right move is to check the official source and the effective date, keep your current records complete, and change procedures before the new rule takes effect. Here's one more situation, this time at a team meeting.",
    "vo_v2": "Monday morning, an applicator texts about a new rule he heard of at the supply store. What do you reply?",
    "clips": {
     "intro": {
      "src": "assets/audio/s14_intro.mp3",
-     "dur": 35.678,
+     "dur": 35.05,
      "cues": [
       {
        "t": 0.15,
@@ -1972,26 +1972,26 @@ window.COURSE = {
       },
       {
        "t": 7.738,
-       "text": "Luis (applicator) texts you: \"Heard at the supply store there's a new Board rule on application records. Do we start the new way today?.\"",
+       "text": "Luis (applicator) texts you: \"Heard at the supply store there's a new Board rule on application records. Do we start the new way today?\"",
        "sel": ".ph-head, .ph-msgs .msg.in"
       },
       {
-       "t": 16.345,
+       "t": 15.717,
        "text": "Here are your options.",
        "sel": ".chooseh"
       },
       {
-       "t": 17.531,
+       "t": 16.904,
        "text": "Option A: Yes, start today, rules apply as soon as you hear about them.",
        "sel": ".choices button.choice:nth-of-type(1)"
       },
       {
-       "t": 22.247,
+       "t": 21.62,
        "text": "Option B: Not yet. Keep following the current rule. I'll check the official text and effective date with our QM, and we'll brief everyone before anything changes.",
        "sel": ".choices button.choice:nth-of-type(2)"
       },
       {
-       "t": 31.493,
+       "t": 30.866,
        "text": "Option C: Ignore it, rules only matter at license renewal.",
        "sel": ".choices button.choice:nth-of-type(3)"
       }

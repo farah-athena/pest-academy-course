@@ -1955,14 +1955,14 @@ window.COURSE = {
    "chat": true,
    "channel": "phone",
    "initials": "BR",
-   "vo": "It's Wednesday, 10:20 am, and the phone rings. It's the Board. Read the call, then choose what you say. Board representative (phone) is on the phone: \"Good morning. We're reviewing a complaint about a termite job on Alder Street. Please send copies of the notices of work completed for that address.\" Here are your options. Option A: Those records are private, so I can't send them. Option B: Of course. I'll pull the Alder Street notices, tell our qualifying manager, and send copies within two business days. Option C: Give me a day, I'll recreate the missing notice tonight. So the right move is to pull the notices, tell your qualifying manager, and send copies within two business days. And never recreate a record after the fact. Here's one more situation, this time about your own renewal.",
+   "vo": "It's Wednesday, 10:20 am, and the phone rings. It's the Board. Read the call, then choose what you say. Board representative is on the phone: \"Good morning. We're reviewing a complaint about a termite job on Alder Street. Please send copies of the notices of work completed for that address.\" Here are your options. Option A: Those records are private, so I can't send them. Option B: Of course. I'll pull the Alder Street notices, tell our qualifying manager, and send copies within two business days. Option C: Give me a day, I'll recreate the missing notice tonight. So the right move is to pull the notices, tell your qualifying manager, and send copies within two business days. And never recreate a record after the fact. Here's one more situation, this time about your own renewal.",
    "vo_in": "It's Wednesday, 10:20 am, and the phone rings. It's the Board.",
    "vo_out": "So the right move is to pull the notices, tell your qualifying manager, and send copies within two business days. And never recreate a record after the fact. Here's one more situation, this time about your own renewal.",
    "vo_v2": "Wednesday morning, a Board representative calls about a complaint and asks for copies of your notices of work completed. What do you say?",
    "clips": {
     "intro": {
      "src": "assets/audio/s14_intro.mp3",
-     "dur": 34.499,
+     "dur": 33.811,
      "cues": [
       {
        "t": 0.15,
@@ -1976,26 +1976,26 @@ window.COURSE = {
       },
       {
        "t": 6.618,
-       "text": "Board representative (phone) is on the phone: \"Good morning. We're reviewing a complaint about a termite job on Alder Street. Please send copies of the notices of work completed for that address.\"",
+       "text": "Board representative is on the phone: \"Good morning. We're reviewing a complaint about a termite job on Alder Street. Please send copies of the notices of work completed for that address.\"",
        "sel": ".ph-head, .ph-msgs .msg.in"
       },
       {
-       "t": 17.625,
+       "t": 16.938,
        "text": "Here are your options.",
        "sel": ".chooseh"
       },
       {
-       "t": 18.812,
+       "t": 18.124,
        "text": "Option A: Those records are private, so I can't send them.",
        "sel": ".choices button.choice:nth-of-type(1)"
       },
       {
-       "t": 22.499,
+       "t": 21.811,
        "text": "Option B: Of course. I'll pull the Alder Street notices, tell our qualifying manager, and send copies within two business days.",
        "sel": ".choices button.choice:nth-of-type(2)"
       },
       {
-       "t": 30.365,
+       "t": 29.677,
        "text": "Option C: Give me a day, I'll recreate the missing notice tonight.",
        "sel": ".choices button.choice:nth-of-type(3)"
       }
