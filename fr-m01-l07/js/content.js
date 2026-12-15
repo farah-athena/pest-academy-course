@@ -1,4 +1,4 @@
-/* FR-M01-L07 content - rebuilt QA-fix lesson (custom player v2) */
+/* FR-M01-L07 content - rebuilt QA-fix lesson (custom player v3: cue-synced VO, locked navigation) */
 window.COURSE = {
  "id": "FR-M01-L07",
  "title": "Consumer disclosures and notices (Part 2 of 2)",
@@ -30,7 +30,49 @@ window.COURSE = {
     "check"
    ],
    "note": "Golden State Pest Solutions and all people, jobs and cases in this lesson are fictional.",
-   "vo": "Hi, I'm Marcus Bell, Qualifying Manager at Golden State Pest Solutions, and I'll be your guide. In Part 1 you met the documents a customer receives and why plain words matter. Now we get specific. California tells a pest control company exactly what to put in writing before a pesticide goes down, and who has to get it. And when a customer signs up at their own kitchen table, the law gives them time to change their mind. Select Start when you're ready."
+   "vo": "Welcome back, it's Marcus. We're continuing consumer disclosures and notices. This is part 2 of 2: the notices California requires, and the right to cancel. This is Field Representative, Module 1, Lesson 7. In four words: Notice, Deliver, Cancel and Get it right. It takes about 30 minutes. Keep your audio on, or turn on captions with the CC button. Quick note: Golden State Pest Solutions and all people, jobs and cases in this lesson are fictional. Last time, you sorted out which document goes to whom. Now let's zoom in on the pesticide notice, how to deliver it, and the customer's right to cancel a contract signed at home. First, here's where part 2 fits.",
+   "vo_in": "Welcome back, it's Marcus. We're continuing consumer disclosures and notices. This is part 2 of 2: the notices California requires, and the right to cancel.",
+   "vo_out": "Last time, you sorted out which document goes to whom. Now let's zoom in on the pesticide notice, how to deliver it, and the customer's right to cancel a contract signed at home. First, here's where part 2 fits.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s01_intro.mp3",
+     "dur": 41.166,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Welcome back, it's Marcus. We're continuing consumer disclosures and notices. This is part 2 of 2: the notices California requires, and the right to cancel.",
+       "sel": ".hero-card h1, .hero-card .sub"
+      },
+      {
+       "t": 10.381,
+       "text": "This is Field Representative, Module 1, Lesson 7.",
+       "sel": ".hero-card .tag"
+      },
+      {
+       "t": 13.661,
+       "text": "In four words: Notice, Deliver, Cancel and Get it right.",
+       "sel": ".tchips"
+      },
+      {
+       "t": 17.782,
+       "text": "It takes about 30 minutes. Keep your audio on, or turn on captions with the CC button.",
+       "sel": ".hero-card .meta"
+      },
+      {
+       "t": 23.26,
+       "text": "Quick note: Golden State Pest Solutions and all people, jobs and cases in this lesson are fictional.",
+       "sel": ".fict"
+      },
+      {
+       "t": 29.169,
+       "text": "Last time, you sorted out which document goes to whom. Now let's zoom in on the pesticide notice, how to deliver it, and the customer's right to cancel a contract signed at home. First, here's where part 2 fits.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s02",
@@ -85,7 +127,64 @@ window.COURSE = {
     "check"
    ],
    "footer": "3 practice checks · Lesson check: 5 questions · Pass mark 80%",
-   "vo": "Here's the plan. Part 1 gave you the why. Part 2 is the how, California style. First, you'll build the written pesticide notice the law requires. Second, you'll work out who gets it, how it's delivered, and when a new one is needed. Third, the customer's right to cancel an agreement signed at home. And fourth, what goes wrong in the field, and how to put it right. There are three practice checks and a five-question lesson check. You'll need eighty percent to pass."
+   "vo": "So, here's where part 2 fits, and what you'll be able to do by the end. Here's the map: lesson 6, Consumer disclosures and notices, Part 1; then lesson 7, Required notices and the right to cancel, Part 2, which is where you are now; then lesson 8, Contracts and service agreements, Part 1. By the end of this lesson, you'll be able to do four things. One: What the notice says. You'll build a complete written pesticide notice for a Branch 2 or 3 application. You'll find that in Business and Professions Code section 8538. Two: Who, how, when. You'll deliver the notice to the right people, in an allowed way, in time, and know when a new one is needed. Three: Right to cancel. You'll give the right-to-cancel paperwork for a sale made at the home and count the cancellation days. That's Civil Code sections 1689.5, 1689.6 and 1689.7. Four: Getting it right. You'll spot notice failures in the field and fix them lawfully, without altering records. The rule is in sections 8641 and 8642 and the Board's regulations, Title 16, section 1970. Along the way you'll get 3 practice checks, then a 5-question lesson check, and you need 80% to pass. That's the plan. Let's start with what the notice must say.",
+   "vo_in": "So, here's where part 2 fits, and what you'll be able to do by the end.",
+   "vo_out": "That's the plan. Let's start with what the notice must say.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s02_intro.mp3",
+     "dur": 82.549,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So, here's where part 2 fits, and what you'll be able to do by the end.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.377,
+       "text": "Here's the map: lesson 6, Consumer disclosures and notices, Part 1; then lesson 7, Required notices and the right to cancel, Part 2, which is where you are now; then lesson 8, Contracts and service agreements, Part 1.",
+       "sel": ".stepper"
+      },
+      {
+       "t": 18.792,
+       "text": "By the end of this lesson, you'll be able to do four things.",
+       "sel": ".objhead, .stem"
+      },
+      {
+       "t": 22.018,
+       "text": "One: What the notice says. You'll build a complete written pesticide notice for a Branch 2 or 3 application. You'll find that in Business and Professions Code section 8538.",
+       "sel": ".ocards .ocard:nth-child(1)"
+      },
+      {
+       "t": 33.027,
+       "text": "Two: Who, how, when. You'll deliver the notice to the right people, in an allowed way, in time, and know when a new one is needed.",
+       "sel": ".ocards .ocard:nth-child(2)"
+      },
+      {
+       "t": 40.992,
+       "text": "Three: Right to cancel. You'll give the right-to-cancel paperwork for a sale made at the home and count the cancellation days. That's Civil Code sections 1689.5, 1689.6 and 1689.7.",
+       "sel": ".ocards .ocard:nth-child(3)"
+      },
+      {
+       "t": 57.824,
+       "text": "Four: Getting it right. You'll spot notice failures in the field and fix them lawfully, without altering records. The rule is in sections 8641 and 8642 and the Board's regulations, Title 16, section 1970.",
+       "sel": ".ocards .ocard:nth-child(4)"
+      },
+      {
+       "t": 73.211,
+       "text": "Along the way you'll get 3 practice checks, then a 5-question lesson check, and you need 80% to pass.",
+       "sel": ".stats"
+      },
+      {
+       "t": 79.426,
+       "text": "That's the plan. Let's start with what the notice must say.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s03",
@@ -141,7 +240,119 @@ window.COURSE = {
      ]
     }
    ],
-   "vo": "Before a Branch 2 or 3 application, the company has to give a clear written notice, in everyday words. It names the pest, and every pesticide you plan to use, with its active ingredient. It carries a caution statement that the law spells out word for word, so don't paraphrase it. And it lists who to call: your company, the county health department, the county agricultural commissioner, and the Structural Pest Control Board. Select each tab."
+   "vo": "First, what the notice must say. Every pesticide notice you hand over needs these pieces. Select each tab. Go in order: each one unlocks when the one before it has finished. You've got four tabs: The pest, Pesticide & active ingredient, Caution statement and Contacts & frequency. Let's start with The pest. Name the pest to be controlled. The whole notice uses words with common and everyday meaning. That comes from section 8538. Next up, Pesticide & active ingredient. Each pesticide proposed to be used, and the active ingredient or ingredients in it. Now, Caution statement. The statement set out in the law, word for word. It begins: 'State law requires that you be given the following information: Caution—Pesticides ARE Toxic Chemicals…' and includes the 24-hour statement: if flu-like symptoms appear, contact your physician or poison control center and your pest control company immediately. And finally, Contacts & frequency. Telephone numbers for your pest control company; the County Health Department (health questions); the County Agricultural Commissioner (application information); and the Structural Pest Control Board (regulatory information, with its address). For a periodic contract, add how often treatment will be done. Compare the two. Draft: 'Pesticides can be harmful. Call us with questions.'. And Lawful: The caution statement word for word, plus all four contact numbers. That's what goes on it. Now, getting it to the right people matters just as much. Let's turn over who gets it, and how.",
+   "vo_in": "First, what the notice must say. Every pesticide notice you hand over needs these pieces.",
+   "vo_out": "That's what goes on it. Now, getting it to the right people matters just as much. Let's turn over who gets it, and how.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s03_intro.mp3",
+     "dur": 17.462,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "First, what the notice must say. Every pesticide notice you hand over needs these pieces.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 5.673,
+       "text": "Select each tab. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 10.362,
+       "text": "You've got four tabs: The pest, Pesticide & active ingredient, Caution statement and Contacts & frequency.",
+       "sel": ".tabs-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s03_i0.mp3",
+      "dur": 9.036,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with The pest.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.433,
+        "text": "Name the pest to be controlled. The whole notice uses words with common and everyday meaning.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 6.494,
+        "text": "That comes from section 8538.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s03_i1.mp3",
+      "dur": 7.958,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, Pesticide & active ingredient.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 2.991,
+        "text": "Each pesticide proposed to be used, and the active ingredient or ingredients in it.",
+        "sel": ".detail .notice > p"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s03_i2.mp3",
+      "dur": 21.069,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, Caution statement.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.656,
+        "text": "The statement set out in the law, word for word. It begins: 'State law requires that you be given the following information: Caution—Pesticides ARE Toxic Chemicals…' and includes the 24-hour statement: if flu-like symptoms appear, contact your physician or poison control center and your pest control company immediately.",
+        "sel": ".detail .notice > p"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s03_i3.mp3",
+      "dur": 29.691,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, Contacts & frequency.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 2.588,
+        "text": "Telephone numbers for your pest control company; the County Health Department (health questions); the County Agricultural Commissioner (application information); and the Structural Pest Control Board (regulatory information, with its address). For a periodic contract, add how often treatment will be done.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 19.696,
+        "text": "Compare the two. Draft: 'Pesticides can be harmful. Call us with questions.'. And Lawful: The caution statement word for word, plus all four contact numbers.",
+        "sel": ".detail .compare"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s03_outro.mp3",
+     "dur": 6.853,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "That's what goes on it. Now, getting it to the right people matters just as much. Let's turn over who gets it, and how.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s04",
@@ -189,7 +400,119 @@ window.COURSE = {
    "noteChips": [
     "BPC 8538(b)"
    ],
-   "vo": "Who gets the notice? The owner, or the owner's agent, and the tenant if someone rents the place. You can mail it, or email it if they gave you an address. You can post it where it will be seen, or hand it over in person. And at a commercial or industrial building, you also post one, unless the owner objects. Turn each card."
+   "vo": "Here's who gets it, and how. Turn over each card in order. Select each card to turn it over. Go in order: each one unlocks when the one before it has finished. You've got four cards: Owner and tenant, Mail or email, Post or hand it over and Commercial building. Let's start with Owner and tenant. The owner, or the owner's agent, AND the tenant, if there is a tenant. You'll find that in section 8538. Next up, Mail or email. First-class mail, or electronic mail if an email address has been provided. Now, Post or hand it over. Post it in a conspicuous place on the property, or deliver it in person. And finally, Commercial building. Also post a notice in a conspicuous place, unless the owner or owner's agent objects, in addition to the other notice. One more note: any one of the three ways is enough for each person, but each person must get it. Those delivery rules come up a lot. Let's practice deciding when a new notice is needed.",
+   "vo_in": "Here's who gets it, and how. Turn over each card in order.",
+   "vo_out": "Those delivery rules come up a lot. Let's practice deciding when a new notice is needed.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s04_intro.mp3",
+     "dur": 15.489,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's who gets it, and how. Turn over each card in order.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 3.557,
+       "text": "Select each card to turn it over. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 8.944,
+       "text": "You've got four cards: Owner and tenant, Mail or email, Post or hand it over and Commercial building.",
+       "sel": ".fgrid"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s04_i0.mp3",
+      "dur": 8.576,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with Owner and tenant.",
+        "sel": null
+       },
+       {
+        "t": 1.895,
+        "text": "The owner, or the owner's agent, AND the tenant, if there is a tenant.",
+        "sel": ".fgrid .fcard:nth-child(1) .back > span:not(.chips)"
+       },
+       {
+        "t": 5.953,
+        "text": "You'll find that in section 8538.",
+        "sel": ".fgrid .fcard:nth-child(1) .back .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s04_i1.mp3",
+      "dur": 6.442,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, Mail or email.",
+        "sel": null
+       },
+       {
+        "t": 2.184,
+        "text": "First-class mail, or electronic mail if an email address has been provided.",
+        "sel": ".fgrid .fcard:nth-child(2) .back > span:not(.chips)"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s04_i2.mp3",
+      "dur": 6.174,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, Post or hand it over.",
+        "sel": null
+       },
+       {
+        "t": 2.097,
+        "text": "Post it in a conspicuous place on the property, or deliver it in person.",
+        "sel": ".fgrid .fcard:nth-child(3) .back > span:not(.chips)"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s04_i3.mp3",
+      "dur": 9.181,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, Commercial building.",
+        "sel": null
+       },
+       {
+        "t": 2.049,
+        "text": "Also post a notice in a conspicuous place, unless the owner or owner's agent objects, in addition to the other notice.",
+        "sel": ".fgrid .fcard:nth-child(4) .back > span:not(.chips)"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s04_outro.mp3",
+     "dur": 10.653,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "One more note: any one of the three ways is enough for each person, but each person must get it.",
+       "sel": ".notebar"
+      },
+      {
+       "t": 5.656,
+       "text": "Those delivery rules come up a lot. Let's practice deciding when a new notice is needed.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s05",
@@ -247,7 +570,89 @@ window.COURSE = {
    ],
    "correct": "Correct – first time, new pesticide, and anyone who hasn't had it. With a periodic contract the notice is needed only at the initial treatment, unless the pesticide changes. Fumigation is Branch 1 work with its own 48-hour timing and form – refer it.",
    "wrong": "Not quite. Ask: has this person had a notice for this pesticide yet?",
-   "vo": "When do you need a new notice? With a periodic service contract, the notice is only required at the first treatment. But if the pesticide changes, a new notice is required. And a tenant who hasn't had one still needs it. Fumigation is a different branch with its own rules. Drag each visit to the right box."
+   "vo": "Time to practice. New notice needed? Sort each situation to the right side. Drag each visit to the right box, then select Submit. On a keyboard: select an item, then a box. There are three boxes. Box 1: New notice, before the application. That's section 8538. Box 2: No new notice needed. Box 3: Branch 1 fumigation, refer. The rule is in regulation 1970.4. And the items: First treatment for a new customer. Visit 4 of a monthly contract, same pesticide. Visit 6, the technician switches to a different pesticide. Quarterly visit, same product, contract on file. First treatment at a rented house, only the owner was notified. Whole-house fumigation for drywood termites. When they're all placed, select Submit. Nice work. So remember: a notice the first time, for a new pesticide, and for anyone who hasn't had it. With a periodic contract, it's only needed at the first treatment, unless the pesticide changes. Now let's test a commercial job with a quick case.",
+   "vo_in": "Time to practice. New notice needed? Sort each situation to the right side.",
+   "vo_out": "Nice work. So remember: a notice the first time, for a new pesticide, and for anyone who hasn't had it. With a periodic contract, it's only needed at the first treatment, unless the pesticide changes. Now let's test a commercial job with a quick case.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s05_intro.mp3",
+     "dur": 47.803,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Time to practice. New notice needed? Sort each situation to the right side.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.908,
+       "text": "Drag each visit to the right box, then select Submit. On a keyboard: select an item, then a box.",
+       "sel": ".instr"
+      },
+      {
+       "t": 11.177,
+       "text": "There are three boxes. Box 1: New notice, before the application. That's section 8538.",
+       "sel": ".zones .zone:nth-child(1)"
+      },
+      {
+       "t": 18.061,
+       "text": "Box 2: No new notice needed.",
+       "sel": ".zones .zone:nth-child(2)"
+      },
+      {
+       "t": 20.232,
+       "text": "Box 3: Branch 1 fumigation, refer. The rule is in regulation 1970.4.",
+       "sel": ".zones .zone:nth-child(3)"
+      },
+      {
+       "t": 26.723,
+       "text": "And the items: First treatment for a new customer.",
+       "sel": ".ditem[data-i=\"0\"]"
+      },
+      {
+       "t": 29.672,
+       "text": "Visit 4 of a monthly contract, same pesticide.",
+       "sel": ".ditem[data-i=\"1\"]"
+      },
+      {
+       "t": 32.813,
+       "text": "Visit 6, the technician switches to a different pesticide.",
+       "sel": ".ditem[data-i=\"2\"]"
+      },
+      {
+       "t": 36.514,
+       "text": "Quarterly visit, same product, contract on file.",
+       "sel": ".ditem[data-i=\"3\"]"
+      },
+      {
+       "t": 39.779,
+       "text": "First treatment at a rented house, only the owner was notified.",
+       "sel": ".ditem[data-i=\"4\"]"
+      },
+      {
+       "t": 43.31,
+       "text": "Whole-house fumigation for drywood termites.",
+       "sel": ".ditem[data-i=\"5\"]"
+      },
+      {
+       "t": 45.741,
+       "text": "When they're all placed, select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s05_outro.mp3",
+     "dur": 15.507,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Nice work. So remember: a notice the first time, for a new pesticide, and for anyone who hasn't had it. With a periodic contract, it's only needed at the first treatment, unless the pesticide changes. Now let's test a commercial job with a quick case.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s06",
@@ -281,7 +686,69 @@ window.COURSE = {
    "answer": 1,
    "correct": "Correct. At a commercial or industrial building a notice is also posted in a conspicuous place, unless the owner or owner's agent objects – in addition to the other notice (BPC 8538(b)).",
    "wrong": "Think about the people in the building who aren't on your email list.",
-   "vo": "Practice check one. A small office building, three tenants, and an owner who wants to email the notice. What else does the law expect?"
+   "vo": "Here's practice check 1. You're starting a new contract at a small office building. You're starting a new general-pest contract at a small office building. The owner says the notice can go to the tenants by email. What else does the law expect at a commercial building? Here are the facts. Job: WO-7012. Site: 3-tenant office building. Service: General pest, monthly. A: Nothing else, email to the tenants is enough. B: Also post a notice in a conspicuous place, unless the owner or agent objects. C: Post a notice only if a tenant asks for one. D: Send the notice to the Structural Pest Control Board. Pick one, then select Submit. So remember: at a commercial or industrial building, a notice is also posted in a conspicuous place, unless the owner or the owner's agent objects, on top of the other notice. Next, let's put that to work and audit a draft notice.",
+   "vo_in": "Here's practice check 1. You're starting a new contract at a small office building.",
+   "vo_out": "So remember: at a commercial or industrial building, a notice is also posted in a conspicuous place, unless the owner or the owner's agent objects, on top of the other notice. Next, let's put that to work and audit a draft notice.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s06_intro.mp3",
+     "dur": 39.995,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's practice check 1. You're starting a new contract at a small office building.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.593,
+       "text": "You're starting a new general-pest contract at a small office building. The owner says the notice can go to the tenants by email. What else does the law expect at a commercial building?",
+       "sel": ".qtext"
+      },
+      {
+       "t": 14.052,
+       "text": "Here are the facts. Job: WO-7012. Site: 3-tenant office building. Service: General pest, monthly.",
+       "sel": ".casecard"
+      },
+      {
+       "t": 23.018,
+       "text": "A: Nothing else, email to the tenants is enough.",
+       "sel": ".opts .opt:nth-child(1)"
+      },
+      {
+       "t": 26.322,
+       "text": "B: Also post a notice in a conspicuous place, unless the owner or agent objects.",
+       "sel": ".opts .opt:nth-child(2)"
+      },
+      {
+       "t": 31.824,
+       "text": "C: Post a notice only if a tenant asks for one.",
+       "sel": ".opts .opt:nth-child(3)"
+      },
+      {
+       "t": 34.757,
+       "text": "D: Send the notice to the Structural Pest Control Board.",
+       "sel": ".opts .opt:nth-child(4)"
+      },
+      {
+       "t": 38.028,
+       "text": "Pick one, then select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s06_outro.mp3",
+     "dur": 14.398,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: at a commercial or industrial building, a notice is also posted in a conspicuous place, unless the owner or the owner's agent objects, on top of the other notice. Next, let's put that to work and audit a draft notice.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s07",
@@ -332,7 +799,84 @@ window.COURSE = {
    "need": 4,
    "hint": "You found {found} of 4. Compare each line with the four tabs on the 'What the notice must say' screen.",
    "reveal": "Four found. Add the active ingredient (8538(a)(2)) · use the caution statement word for word (8538(a)(3)) · add the County Agricultural Commissioner (8538(a)(3)) · give the tenant her own notice (8538(a), (b)). Monday-for-Wednesday is fine for Branch 2 – it only has to be before the application.",
-   "vo": "Here's a draft notice a new rep put together. Some of it is fine. Some of it wouldn't pass. Check every line against what the law requires, flag the four problems, and select Check."
+   "vo": "Let's audit the draft notice. Some pieces are missing or wrong. Select the 4 lines that don't meet the law, then select Check. Here's the sheet: Draft Pesticide Notice, WO-7031, 14 Laurel Ct. Pest: German cockroaches. Product: 'Roach gel bait', no active ingredient listed. Caution: 'Pesticides can be harmful. Call us with questions.'. Contacts: Company, County Health Dept, S-P-C-B, no County Agricultural Commissioner. Frequency: Monthly. Given to: Owner P. Shah by email, the house is rented to D. Reyes. Timing: Emailed Monday, first application Wednesday. Select the four you think break a rule, then select Check. Good eye. The big lessons: add the active ingredient, use the caution statement word for word, add the County Agricultural Commissioner, and give the tenant her own notice. Now let's walk through delivering the notice on a first visit.",
+   "vo_in": "Let's audit the draft notice. Some pieces are missing or wrong.",
+   "vo_out": "Good eye. The big lessons: add the active ingredient, use the caution statement word for word, add the County Agricultural Commissioner, and give the tenant her own notice. Now let's walk through delivering the notice on a first visit.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s07_intro.mp3",
+     "dur": 42.933,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Let's audit the draft notice. Some pieces are missing or wrong.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 3.911,
+       "text": "Select the 4 lines that don't meet the law, then select Check.",
+       "sel": ".instr"
+      },
+      {
+       "t": 7.455,
+       "text": "Here's the sheet: Draft Pesticide Notice, WO-7031, 14 Laurel Ct.",
+       "sel": ".shead"
+      },
+      {
+       "t": 14.111,
+       "text": "Pest: German cockroaches.",
+       "sel": ".srows .srow:nth-child(1)"
+      },
+      {
+       "t": 16.052,
+       "text": "Product: 'Roach gel bait', no active ingredient listed.",
+       "sel": ".srows .srow:nth-child(2)"
+      },
+      {
+       "t": 19.763,
+       "text": "Caution: 'Pesticides can be harmful. Call us with questions.'.",
+       "sel": ".srows .srow:nth-child(3)"
+      },
+      {
+       "t": 23.547,
+       "text": "Contacts: Company, County Health Dept, S-P-C-B, no County Agricultural Commissioner.",
+       "sel": ".srows .srow:nth-child(4)"
+      },
+      {
+       "t": 29.724,
+       "text": "Frequency: Monthly.",
+       "sel": ".srows .srow:nth-child(5)"
+      },
+      {
+       "t": 31.285,
+       "text": "Given to: Owner P. Shah by email, the house is rented to D. Reyes.",
+       "sel": ".srows .srow:nth-child(6)"
+      },
+      {
+       "t": 36.538,
+       "text": "Timing: Emailed Monday, first application Wednesday.",
+       "sel": ".srows .srow:nth-child(7)"
+      },
+      {
+       "t": 39.936,
+       "text": "Select the four you think break a rule, then select Check.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s07_outro.mp3",
+     "dur": 13.107,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Good eye. The big lessons: add the active ingredient, use the caution statement word for word, add the County Agricultural Commissioner, and give the tenant her own notice. Now let's walk through delivering the notice on a first visit.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s08",
@@ -388,7 +932,156 @@ window.COURSE = {
      ]
     }
    ],
-   "vo": "Let's walk a first visit. Start by finding out who lives there. Prepare the notice from the company template. Get it to each person before the first application. Answer questions in plain words, and pass health questions to the numbers on the notice. Note how you delivered it. And if the product changes later, a new notice goes out first. Select each step."
+   "vo": "Here's delivering the notice on a first visit, step by step. Select each step. Go in order: each one unlocks when the one before it has finished. You've got six steps: Who lives there?, Prepare the notice, Deliver it in time, Answer within your role, Note the delivery and Product changed?. Step 1: Who lives there?. Find out who the owner (or agent) is, and whether a tenant lives there. That comes from section 8538. Step 2: Prepare the notice. Use the company template and check every element: pest, pesticide and active ingredient, caution statement, contacts, frequency. Step 3: Deliver it in time. Mail, email, posting or in person, before the first application. Commercial or industrial building: post one too. Step 4: Answer within your role. Plain words. Health questions go to the numbers on the notice. Unsure? Ask your QM. That part is company practice, not a legal rule. Step 5: Note the delivery. Record how and when each person got the notice on the work order. That part is company practice, not a legal rule. Step 6: Product changed?. A different pesticide means a new notice, before the new product is used. Do it that way every time. Now let's switch to a different protection: the right to cancel at home.",
+   "vo_in": "Here's delivering the notice on a first visit, step by step.",
+   "vo_out": "Do it that way every time. Now let's switch to a different protection: the right to cancel at home.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s08_intro.mp3",
+     "dur": 17.014,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's delivering the notice on a first visit, step by step.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 3.683,
+       "text": "Select each step. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 8.386,
+       "text": "You've got six steps: Who lives there?, Prepare the notice, Deliver it in time, Answer within your role, Note the delivery and Product changed?.",
+       "sel": ".proc-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s08_i0.mp3",
+      "dur": 8.797,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 1: Who lives there?.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.002,
+        "text": "Find out who the owner (or agent) is, and whether a tenant lives there.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 6.255,
+        "text": "That comes from section 8538.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s08_i1.mp3",
+      "dur": 10.539,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 2: Prepare the notice.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.201,
+        "text": "Use the company template and check every element: pest, pesticide and active ingredient, caution statement, contacts, frequency.",
+        "sel": ".detail > p"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s08_i2.mp3",
+      "dur": 10.352,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 3: Deliver it in time.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.326,
+        "text": "Mail, email, posting or in person, before the first application. Commercial or industrial building: post one too.",
+        "sel": ".detail > p"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s08_i3.mp3",
+      "dur": 11.015,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 4: Answer within your role.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.583,
+        "text": "Plain words. Health questions go to the numbers on the notice. Unsure? Ask your QM.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 8.098,
+        "text": "That part is company practice, not a legal rule.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s08_i4.mp3",
+      "dur": 8.733,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 5: Note the delivery.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.265,
+        "text": "Record how and when each person got the notice on the work order.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 5.816,
+        "text": "That part is company practice, not a legal rule.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s08_i5.mp3",
+      "dur": 6.17,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Step 6: Product changed?.",
+        "sel": ".detail .stepk, .detail h3, .detail .pcard"
+       },
+       {
+        "t": 2.038,
+        "text": "A different pesticide means a new notice, before the new product is used.",
+        "sel": ".detail > p"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s08_outro.mp3",
+     "dur": 5.297,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Do it that way every time. Now let's switch to a different protection: the right to cancel at home.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s09",
@@ -435,7 +1128,124 @@ window.COURSE = {
      ]
     }
    ],
-   "vo": "Now the second kind of disclosure: the right to cancel. When a customer agrees to service at home, for twenty-five dollars or more, California gives them time to change their mind. That's three business days, or five if they're sixty-five or older. The agreement has to come with the right paperwork, in the language you used to sell it, and the customer cancels in writing. Select each tab."
+   "vo": "Now, the right to cancel at home. If you sell at a customer's home, this one's for you. Select each tab. Go in order: each one unlocks when the one before it has finished. You've got four tabs: When it applies, The deadline, The paperwork and How they cancel. Let's start with When it applies. A home solicitation contract: goods or services of $25 or more, agreed somewhere other than the seller's business premises, for example, at the customer's kitchen table. You'll find that in Civil Code section 1689.5. Next up, The deadline. Until midnight of the 3rd business day after the day the buyer signs, the 5th business day if the buyer is 65 or older. A business day is every calendar day except Sunday and the listed holidays (New Year's Day, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving, Christmas). That's Civil Code section 1689.6. Now, The paperwork. Written in the same language as the sales talk; dated and signed; the right-to-cancel statement in bold next to the signature; seller's name, address, email and phone on page 1; a 'Notice of Cancellation' form attached in duplicate; and tell the buyer out loud about the right to cancel in writing. The rule is in Civil Code section 1689.7. And finally, How they cancel. In writing, to the address or email address in the agreement. Any wording counts if it shows they don't want to be bound. A mailed notice counts when it's mailed. Until the seller gets the paperwork right, the buyer can still cancel. Those cancel rules are easy to get wrong, so let's count some days in practice check 2.",
+   "vo_in": "Now, the right to cancel at home. If you sell at a customer's home, this one's for you.",
+   "vo_out": "Those cancel rules are easy to get wrong, so let's count some days in practice check 2.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s09_intro.mp3",
+     "dur": 15.162,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Now, the right to cancel at home. If you sell at a customer's home, this one's for you.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 5.104,
+       "text": "Select each tab. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 9.793,
+       "text": "You've got four tabs: When it applies, The deadline, The paperwork and How they cancel.",
+       "sel": ".tabs-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s09_i0.mp3",
+      "dur": 17.083,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with When it applies.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.802,
+        "text": "A home solicitation contract: goods or services of $25 or more, agreed somewhere other than the seller's business premises, for example, at the customer's kitchen table.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 12.389,
+        "text": "You'll find that in Civil Code section 1689.5.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s09_i1.mp3",
+      "dur": 26.472,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, The deadline.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.731,
+        "text": "Until midnight of the 3rd business day after the day the buyer signs, the 5th business day if the buyer is 65 or older. A business day is every calendar day except Sunday and the listed holidays (New Year's Day, Washington's Birthday, Memorial Day, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving, Christmas).",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 22.316,
+        "text": "That's Civil Code section 1689.6.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s09_i2.mp3",
+      "dur": 22.813,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, The paperwork.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.519,
+        "text": "Written in the same language as the sales talk; dated and signed; the right-to-cancel statement in bold next to the signature; seller's name, address, email and phone on page 1; a 'Notice of Cancellation' form attached in duplicate; and tell the buyer out loud about the right to cancel in writing.",
+        "sel": ".detail .notice > p"
+       },
+       {
+        "t": 18.16,
+        "text": "The rule is in Civil Code section 1689.7.",
+        "sel": ".detail .nhead"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s09_i3.mp3",
+      "dur": 14.571,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, How they cancel.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 2.061,
+        "text": "In writing, to the address or email address in the agreement. Any wording counts if it shows they don't want to be bound. A mailed notice counts when it's mailed. Until the seller gets the paperwork right, the buyer can still cancel.",
+        "sel": ".detail .notice > p"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s09_outro.mp3",
+     "dur": 4.899,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Those cancel rules are easy to get wrong, so let's count some days in practice check 2.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s10",
@@ -477,7 +1287,69 @@ window.COURSE = {
    "answer": 1,
    "correct": "Correct. Business days exclude Sundays, so count Saturday 12 (1), Monday 14 (2), Tuesday 15 (3). He has until midnight Tuesday. If he were 65 or older: Wednesday 16 (4) and Thursday 17 (5) (Civ. Code 1689.5(e), 1689.6(a)).",
    "wrong": "Saturdays count; Sundays don't. Start counting the day after he signs.",
-   "vo": "Practice check two. Count the days. Mr. Lee signs at home on a Friday. When does his right to cancel run out?"
+   "vo": "Practice check 2. A customer signs at home on a Friday. Until when can he cancel? Mr. Lee (52) signs a 12-month service agreement at his home on Friday 11 December. Until when can he cancel? (No holidays fall in this week.). Here are the facts. Fri 11: Signed. Sat 12: Business day. Sun 13: Not a business day. Mon 14: Business day. Tue 15: Business day. A: Until midnight Monday 14 December. B: Until midnight Tuesday 15 December. C: Until midnight Wednesday 16 December. D: He can't cancel once he has signed. Pick one, then select Submit. So remember: business days skip Sundays but include Saturdays, so he has until midnight Tuesday. Customers 65 or older get more time. Next, a quick true or not round.",
+   "vo_in": "Practice check 2. A customer signs at home on a Friday. Until when can he cancel?",
+   "vo_out": "So remember: business days skip Sundays but include Saturdays, so he has until midnight Tuesday. Customers 65 or older get more time. Next, a quick true or not round.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s10_intro.mp3",
+     "dur": 40.265,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Practice check 2. A customer signs at home on a Friday. Until when can he cancel?",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 5.35,
+       "text": "Mr. Lee (52) signs a 12-month service agreement at his home on Friday 11 December. Until when can he cancel? (No holidays fall in this week.).",
+       "sel": ".qtext"
+      },
+      {
+       "t": 14.71,
+       "text": "Here are the facts. Fri 11: Signed. Sat 12: Business day. Sun 13: Not a business day. Mon 14: Business day. Tue 15: Business day.",
+       "sel": ".casecard"
+      },
+      {
+       "t": 26.714,
+       "text": "A: Until midnight Monday 14 December.",
+       "sel": ".opts .opt:nth-child(1)"
+      },
+      {
+       "t": 29.782,
+       "text": "B: Until midnight Tuesday 15 December.",
+       "sel": ".opts .opt:nth-child(2)"
+      },
+      {
+       "t": 32.775,
+       "text": "C: Until midnight Wednesday 16 December.",
+       "sel": ".opts .opt:nth-child(3)"
+      },
+      {
+       "t": 35.788,
+       "text": "D: He can't cancel once he has signed.",
+       "sel": ".opts .opt:nth-child(4)"
+      },
+      {
+       "t": 38.298,
+       "text": "Pick one, then select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s10_outro.mp3",
+     "dur": 11.439,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: business days skip Sundays but include Saturdays, so he has until midnight Tuesday. Customers 65 or older get more time. Next, a quick true or not round.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s11",
@@ -532,7 +1404,84 @@ window.COURSE = {
    "need": 5,
    "correct": "Correct – 5 of 5. The notice is the law, not a favor; the caution wording is fixed; and Saturdays are business days.",
    "wrong": "Not quite. Look again at the statements about wording and Saturdays.",
-   "vo": "Time to sort fact from habit. Some of these are things people say in the field that just aren't true. Pick the five statements that are, and select Check."
+   "vo": "True or not? Read each statement carefully, because some are close, but not quite. Select the 5 statements that are true, then select Check. Number 1: For Branch 2 work, the pesticide notice must be given no later than before the application. Number 2: A notice is only needed if the customer asks for one. Number 3: If a tenant lives there, the tenant gets the notice as well as the owner. Number 4: You may rewrite the caution statement in your own words to make it friendlier. Number 5: With a periodic contract, a new notice is required when the pesticide changes. Number 6: Saturdays don't count when you work out the 3-day right to cancel. Number 7: A customer aged 65 or older has 5 business days to cancel an agreement signed at home. Number 8: Breaking the notice rules is a misdemeanor and a ground for discipline. Choose your five, then select Check. Nicely done. So remember: the notice is the law, not a favor, the caution wording is fixed, and Saturdays are business days. Let's try one more practice check, about language.",
+   "vo_in": "True or not? Read each statement carefully, because some are close, but not quite.",
+   "vo_out": "Nicely done. So remember: the notice is the law, not a favor, the caution wording is fixed, and Saturdays are business days. Let's try one more practice check, about language.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s11_intro.mp3",
+     "dur": 51.883,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "True or not? Read each statement carefully, because some are close, but not quite.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 5.479,
+       "text": "Select the 5 statements that are true, then select Check.",
+       "sel": ".instr"
+      },
+      {
+       "t": 8.599,
+       "text": "Number 1: For Branch 2 work, the pesticide notice must be given no later than before the application.",
+       "sel": ".clist .citem:nth-child(1)"
+      },
+      {
+       "t": 14.892,
+       "text": "Number 2: A notice is only needed if the customer asks for one.",
+       "sel": ".clist .citem:nth-child(2)"
+      },
+      {
+       "t": 18.692,
+       "text": "Number 3: If a tenant lives there, the tenant gets the notice as well as the owner.",
+       "sel": ".clist .citem:nth-child(3)"
+      },
+      {
+       "t": 23.385,
+       "text": "Number 4: You may rewrite the caution statement in your own words to make it friendlier.",
+       "sel": ".clist .citem:nth-child(4)"
+      },
+      {
+       "t": 28.159,
+       "text": "Number 5: With a periodic contract, a new notice is required when the pesticide changes.",
+       "sel": ".clist .citem:nth-child(5)"
+      },
+      {
+       "t": 33.833,
+       "text": "Number 6: Saturdays don't count when you work out the 3-day right to cancel.",
+       "sel": ".clist .citem:nth-child(6)"
+      },
+      {
+       "t": 38.319,
+       "text": "Number 7: A customer aged 65 or older has 5 business days to cancel an agreement signed at home.",
+       "sel": ".clist .citem:nth-child(7)"
+      },
+      {
+       "t": 45.121,
+       "text": "Number 8: Breaking the notice rules is a misdemeanor and a ground for discipline.",
+       "sel": ".clist .citem:nth-child(8)"
+      },
+      {
+       "t": 49.725,
+       "text": "Choose your five, then select Check.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s11_outro.mp3",
+     "dur": 11.008,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Nicely done. So remember: the notice is the law, not a favor, the caution wording is fixed, and Saturdays are business days. Let's try one more practice check, about language.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s12",
@@ -566,7 +1515,69 @@ window.COURSE = {
    "answer": 1,
    "correct": "Correct. For a home solicitation contract, the agreement and the Notice of Cancellation are written in the same language as principally used in the oral sales presentation (Civ. Code 1689.7(a), (c)).",
    "wrong": "Follow the language you actually used to make the sale.",
-   "vo": "Practice check three. You made the sale in Spanish. What language does the paperwork need to be in?"
+   "vo": "Practice check 3. You explain the plan in Spanish at the customer's kitchen table. You explain the service plan in Spanish at the customer's kitchen table and she agrees to sign. In what language must the agreement and the Notice of Cancellation be written? Here are the facts. Visit: Home. Sales talk: In Spanish. Plan: 12-month service. A: English, contracts in California are always in English. B: Spanish, the language principally used in the sales presentation. C: Either, the customer can choose later. D: Spanish only if the agreement is over $500. Pick one, then select Submit. So remember: for a home sale, the agreement and the Notice of Cancellation are in the same language you mainly used in the sales talk. Next, let's follow the notice trail from sale to service.",
+   "vo_in": "Practice check 3. You explain the plan in Spanish at the customer's kitchen table.",
+   "vo_out": "So remember: for a home sale, the agreement and the Notice of Cancellation are in the same language you mainly used in the sales talk. Next, let's follow the notice trail from sale to service.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s12_intro.mp3",
+     "dur": 37.779,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Practice check 3. You explain the plan in Spanish at the customer's kitchen table.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.827,
+       "text": "You explain the service plan in Spanish at the customer's kitchen table and she agrees to sign. In what language must the agreement and the Notice of Cancellation be written?",
+       "sel": ".qtext"
+      },
+      {
+       "t": 13.782,
+       "text": "Here are the facts. Visit: Home. Sales talk: In Spanish. Plan: 12-month service.",
+       "sel": ".casecard"
+      },
+      {
+       "t": 20.616,
+       "text": "A: English, contracts in California are always in English.",
+       "sel": ".opts .opt:nth-child(1)"
+      },
+      {
+       "t": 24.898,
+       "text": "B: Spanish, the language principally used in the sales presentation.",
+       "sel": ".opts .opt:nth-child(2)"
+      },
+      {
+       "t": 29.035,
+       "text": "C: Either, the customer can choose later.",
+       "sel": ".opts .opt:nth-child(3)"
+      },
+      {
+       "t": 32.032,
+       "text": "D: Spanish only if the agreement is over $500.",
+       "sel": ".opts .opt:nth-child(4)"
+      },
+      {
+       "t": 35.812,
+       "text": "Pick one, then select Submit.",
+       "sel": ".actbar"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s12_outro.mp3",
+     "dur": 10.936,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: for a home sale, the agreement and the Notice of Cancellation are in the same language you mainly used in the sales talk. Next, let's follow the notice trail from sale to service.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s13",
@@ -624,7 +1635,150 @@ window.COURSE = {
     }
    ],
    "note": "Schools and child care facilities have their own notification rules – refer them to your QM.",
-   "vo": "Let's put the pieces in order. It starts with the sale, and the right-to-cancel paperwork. Before the first application, the pesticide notice goes out. The application itself is recorded. If the product changes, a new notice goes out first. And the whole trail is kept, honestly, for at least three years. Select each point."
+   "vo": "Here's the notice trail from sale to service. Let's go through it, point by point. Select each point. Go in order: each one unlocks when the one before it has finished. You've got five points: Sale at the home, Before the first application, The application, Pesticide changes and Keep the trail. Let's start with Sale at the home. Agreement in the language of the sale, right-to-cancel statement, Notice of Cancellation in duplicate, and the right explained out loud. That comes from Civil Code section 1689.7. Next up, Before the first application, marked Notice. Pesticide notice to the owner (or agent) and the tenant; at a commercial building, post it too. You'll find that in section 8538. Now, The application, marked Record. The application record: date and time, owner, address, areas treated, target pests, product and registration number, amount, and who applied it. That's regulation 1970. Then there's Pesticide changes, marked New notice. A new notice before the new product is used. And finally, Keep the trail, marked 3 years. Records kept at least three years. Never backdate or alter them, a fraudulent act is a ground for discipline. The rule is in sections 8652 and 8642. One more tip: schools and child care facilities have their own notification rules, refer them to your QM. That's the whole trail. Now let's put you in a couple of real situations, starting at a tenant's door.",
+   "vo_in": "Here's the notice trail from sale to service. Let's go through it, point by point.",
+   "vo_out": "That's the whole trail. Now let's put you in a couple of real situations, starting at a tenant's door.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s13_intro.mp3",
+     "dur": 17.32,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's the notice trail from sale to service. Let's go through it, point by point.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.841,
+       "text": "Select each point. Go in order: each one unlocks when the one before it has finished.",
+       "sel": ".instr"
+      },
+      {
+       "t": 9.518,
+       "text": "You've got five points: Sale at the home, Before the first application, The application, Pesticide changes and Keep the trail.",
+       "sel": ".tl-row"
+      }
+     ]
+    },
+    "items": [
+     {
+      "src": "assets/audio/s13_i0.mp3",
+      "dur": 13.433,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Let's start with Sale at the home.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 1.74,
+        "text": "Agreement in the language of the sale, right-to-cancel statement, Notice of Cancellation in duplicate, and the right explained out loud.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 8.957,
+        "text": "That comes from Civil Code section 1689.7.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s13_i1.mp3",
+      "dur": 12.131,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Next up, Before the first application, marked Notice.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 3.631,
+        "text": "Pesticide notice to the owner (or agent) and the tenant; at a commercial building, post it too.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 9.508,
+        "text": "You'll find that in section 8538.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s13_i2.mp3",
+      "dur": 14.919,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Now, The application, marked Record.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 2.508,
+        "text": "The application record: date and time, owner, address, areas treated, target pests, product and registration number, amount, and who applied it.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 12.887,
+        "text": "That's regulation 1970.",
+        "sel": ".detail .chips"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s13_i3.mp3",
+      "dur": 5.47,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "Then there's Pesticide changes, marked New notice.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 3.005,
+        "text": "A new notice before the new product is used.",
+        "sel": ".detail > p"
+       }
+      ]
+     },
+     {
+      "src": "assets/audio/s13_i4.mp3",
+      "dur": 13.78,
+      "cues": [
+       {
+        "t": 0.15,
+        "text": "And finally, Keep the trail, marked 3 years.",
+        "sel": ".detail h3"
+       },
+       {
+        "t": 3.122,
+        "text": "Records kept at least three years. Never backdate or alter them, a fraudulent act is a ground for discipline.",
+        "sel": ".detail > p"
+       },
+       {
+        "t": 9.372,
+        "text": "The rule is in sections 8652 and 8642.",
+        "sel": ".detail .chips"
+       }
+      ]
+     }
+    ],
+    "outro": {
+     "src": "assets/audio/s13_outro.mp3",
+     "dur": 11.98,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "One more tip: schools and child care facilities have their own notification rules, refer them to your QM.",
+       "sel": ".notebar"
+      },
+      {
+       "t": 6.52,
+       "text": "That's the whole trail. Now let's put you in a couple of real situations, starting at a tenant's door.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s14",
@@ -653,7 +1807,69 @@ window.COURSE = {
     }
    ],
    "ticket": true,
-   "vo": "Thursday morning, first treatment at a rental. The tenant opens the door, and she's not happy. Luis is already unloading. What do you do?"
+   "vo": "It's Thursday, 8:10 am, and a tenant meets you at the door. Read the situation, then choose what you do. Here's the ticket. Dana Reyes (tenant), at the door, WO-7031, 14 Laurel Ct. Nobody told me anything about spraying. I've got a toddler. What are you putting down? And there's a note for you: First treatment. Owner P. Shah emailed the notice Monday. Luis (applicator) is unloading. Here are your options. Option A: Give Dana her own notice now, go through it with her, start only after she has it, and note the delivery. Option B: Go ahead, the owner already got the notice on Monday. Option C: Treat first and leave the notice in her mailbox on the way out. So the right move: the tenant gets the notice too, and for Branch 2 it's before the application. Point her to the health and poison-control numbers, and answer what you can. Here's one more situation, an email on a Saturday.",
+   "vo_in": "It's Thursday, 8:10 am, and a tenant meets you at the door.",
+   "vo_out": "So the right move: the tenant gets the notice too, and for Branch 2 it's before the application. Point her to the health and poison-control numbers, and answer what you can. Here's one more situation, an email on a Saturday.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s14_intro.mp3",
+     "dur": 42.761,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "It's Thursday, 8:10 am, and a tenant meets you at the door.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 3.795,
+       "text": "Read the situation, then choose what you do.",
+       "sel": ".instr"
+      },
+      {
+       "t": 6.249,
+       "text": "Here's the ticket. Dana Reyes (tenant), at the door, WO-7031, 14 Laurel Ct. Nobody told me anything about spraying. I've got a toddler. What are you putting down?",
+       "sel": ".scene .bubble"
+      },
+      {
+       "t": 18.268,
+       "text": "And there's a note for you: First treatment. Owner P. Shah emailed the notice Monday. Luis (applicator) is unloading.",
+       "sel": ".sticky"
+      },
+      {
+       "t": 25.991,
+       "text": "Here are your options.",
+       "sel": null
+      },
+      {
+       "t": 27.177,
+       "text": "Option A: Give Dana her own notice now, go through it with her, start only after she has it, and note the delivery.",
+       "sel": ".choices button.choice:nth-of-type(1)"
+      },
+      {
+       "t": 34.181,
+       "text": "Option B: Go ahead, the owner already got the notice on Monday.",
+       "sel": ".choices button.choice:nth-of-type(2)"
+      },
+      {
+       "t": 38.309,
+       "text": "Option C: Treat first and leave the notice in her mailbox on the way out.",
+       "sel": ".choices button.choice:nth-of-type(3)"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s14_outro.mp3",
+     "dur": 12.561,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So the right move: the tenant gets the notice too, and for Branch 2 it's before the application. Point her to the health and poison-control numbers, and answer what you can. Here's one more situation, an email on a Saturday.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s15",
@@ -682,7 +1898,69 @@ window.COURSE = {
     }
    ],
    "ticket": true,
-   "vo": "Saturday afternoon, an email from a customer you signed up on Tuesday. She's sixty-eight, and she wants to cancel. The office manager says it's too late. What do you do?"
+   "vo": "Now it's Saturday, 4:30 pm, and an email comes in from a customer who signed at home. Read the message and the note, then choose what you do. Here's the ticket. Email, Rosa Ortega (68), signed at home Tue 8 Dec. I've changed my mind. Please cancel., sent Saturday 12 December to the email address in the agreement. And there's a note for you: It's been more than 3 days. Tell her it's too late., office manager. Here are your options. Option A: Tell her it's too late, three days have passed. Option B: Treat the email as her written cancellation, confirm it, and route it to the office so any payment is returned as the Notice of Cancellation says. Option C: Offer her a discount to stay and don't mention the right to cancel. So remember: written notice to the email address in the agreement is a cancellation, and any wording that shows she doesn't want to be bound counts. Before the lesson check, let's do one quick sorting round.",
+   "vo_in": "Now it's Saturday, 4:30 pm, and an email comes in from a customer who signed at home.",
+   "vo_out": "So remember: written notice to the email address in the agreement is a cancellation, and any wording that shows she doesn't want to be bound counts. Before the lesson check, let's do one quick sorting round.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s15_intro.mp3",
+     "dur": 44.233,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Now it's Saturday, 4:30 pm, and an email comes in from a customer who signed at home.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 5.328,
+       "text": "Read the message and the note, then choose what you do.",
+       "sel": ".instr"
+      },
+      {
+       "t": 7.982,
+       "text": "Here's the ticket. Email, Rosa Ortega (68), signed at home Tue 8 Dec. I've changed my mind. Please cancel., sent Saturday 12 December to the email address in the agreement.",
+       "sel": ".scene .bubble"
+      },
+      {
+       "t": 19.916,
+       "text": "And there's a note for you: It's been more than 3 days. Tell her it's too late., office manager.",
+       "sel": ".sticky"
+      },
+      {
+       "t": 25.623,
+       "text": "Here are your options.",
+       "sel": null
+      },
+      {
+       "t": 26.81,
+       "text": "Option A: Tell her it's too late, three days have passed.",
+       "sel": ".choices button.choice:nth-of-type(1)"
+      },
+      {
+       "t": 30.186,
+       "text": "Option B: Treat the email as her written cancellation, confirm it, and route it to the office so any payment is returned as the Notice of Cancellation says.",
+       "sel": ".choices button.choice:nth-of-type(2)"
+      },
+      {
+       "t": 39.344,
+       "text": "Option C: Offer her a discount to stay and don't mention the right to cancel.",
+       "sel": ".choices button.choice:nth-of-type(3)"
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s15_outro.mp3",
+     "dur": 11.364,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "So remember: written notice to the email address in the agreement is a cancellation, and any wording that shows she doesn't want to be bound counts. Before the lesson check, let's do one quick sorting round.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s16",
@@ -741,7 +2019,59 @@ window.COURSE = {
    "correct": "Correct – three different documents. The pesticide notice protects the people who live or work there; the right-to-cancel paperwork protects the buyer; fumigation has its own Branch 1 form – refer it.",
    "wrong": "Who is each document protecting?",
    "game": true,
-   "vo": "Let's finish this part by keeping the documents straight. Each item belongs to one of three documents. Sort each one where it belongs."
+   "vo": "Which notice is it? This one's a quick sorting game. Sort each item into the document it belongs to. The clock is just for fun, there is no time limit. There are three boxes. Box 1: Pesticide notice. That comes from section 8538. Box 2: Right-to-cancel paperwork. You'll find that in Civil Code section 1689.7. Box 3: Branch 1 fumigation, refer. That's regulation 1970.4. Each item pops up on its own card. Pick the box it belongs in, and keep going till they're all sorted. Nice work. Three different documents: the pesticide notice protects the people who live or work there, the right-to-cancel paperwork protects the buyer, and fumigation has its own Branch 1 form, so refer it. You're ready for the lesson check.",
+   "vo_in": "Which notice is it? This one's a quick sorting game.",
+   "vo_out": "Nice work. Three different documents: the pesticide notice protects the people who live or work there, the right-to-cancel paperwork protects the buyer, and fumigation has its own Branch 1 form, so refer it. You're ready for the lesson check.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s16_intro.mp3",
+     "dur": 33.828,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Which notice is it? This one's a quick sorting game.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 3.078,
+       "text": "Sort each item into the document it belongs to. The clock is just for fun, there is no time limit.",
+       "sel": ".instr"
+      },
+      {
+       "t": 8.631,
+       "text": "There are three boxes. Box 1: Pesticide notice. That comes from section 8538.",
+       "sel": ".gzone[data-z=\"pest\"]"
+      },
+      {
+       "t": 15.102,
+       "text": "Box 2: Right-to-cancel paperwork. You'll find that in Civil Code section 1689.7.",
+       "sel": ".gzone[data-z=\"cancel\"]"
+      },
+      {
+       "t": 22.394,
+       "text": "Box 3: Branch 1 fumigation, refer. That's regulation 1970.4.",
+       "sel": ".gzone[data-z=\"fum\"]"
+      },
+      {
+       "t": 28.315,
+       "text": "Each item pops up on its own card. Pick the box it belongs in, and keep going till they're all sorted.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": {
+     "src": "assets/audio/s16_outro.mp3",
+     "dur": 14.488,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Nice work. Three different documents: the pesticide notice protects the people who live or work there, the right-to-cancel paperwork protects the buyer, and fumigation has its own Branch 1 form, so refer it. You're ready for the lesson check.",
+       "sel": null
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s17",
@@ -757,7 +2087,54 @@ window.COURSE = {
     "No time limit",
     "2 attempts"
    ],
-   "vo": "Time to show what you know. You'll get five questions drawn from this lesson. You need four out of five to pass. There's no time limit, and you'll have two attempts. Select Begin when you're ready."
+   "vo": "Okay, it's time for your lesson check. Show what you know about California's customer notices and the right to cancel. 5 questions from this lesson. Pass mark 80% – that's 4 out of 5. No time limit. 2 attempts. Take your time. When you're ready, start the check.",
+   "vo_in": "Okay, it's time for your lesson check.",
+   "vo_out": "Take your time. When you're ready, start the check.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s17_intro.mp3",
+     "dur": 15.881,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Okay, it's time for your lesson check.",
+       "sel": ".hero-card h1, .hero-card .brandpill"
+      },
+      {
+       "t": 2.358,
+       "text": "Show what you know about California's customer notices and the right to cancel.",
+       "sel": ".hero-card .sub"
+      },
+      {
+       "t": 6.377,
+       "text": "5 questions from this lesson.",
+       "sel": ".rules li:nth-child(1)"
+      },
+      {
+       "t": 8.047,
+       "text": "Pass mark 80% – that's 4 out of 5.",
+       "sel": ".rules li:nth-child(2)"
+      },
+      {
+       "t": 10.846,
+       "text": "No time limit.",
+       "sel": ".rules li:nth-child(3)"
+      },
+      {
+       "t": 11.945,
+       "text": "2 attempts.",
+       "sel": ".rules li:nth-child(4)"
+      },
+      {
+       "t": 12.92,
+       "text": "Take your time. When you're ready, start the check.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s18",
@@ -766,7 +2143,29 @@ window.COURSE = {
    "pose": "think",
    "topic": "LESSON CHECK",
    "title": "Lesson check",
-   "vo": "Answer each question, then select Submit."
+   "vo": "Here's your lesson check. Read each question carefully, and pick your best answer. Good luck. You've got this.",
+   "vo_in": "Here's your lesson check. Read each question carefully, and pick your best answer.",
+   "vo_out": "Good luck. You've got this.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s18_intro.mp3",
+     "dur": 6.349,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Here's your lesson check. Read each question carefully, and pick your best answer.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 4.444,
+       "text": "Good luck. You've got this.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   },
   {
    "id": "s19",
@@ -796,7 +2195,64 @@ window.COURSE = {
    "next": "Next: FR-M01-L08 Contracts and service agreements (Part 1 of 3)",
    "pdf": "resources/FR-M01-L07_Customer_Notices_Quick_Guide.pdf",
    "pdfLabel": "Download the California Customer Notices Quick Guide (PDF)",
-   "vo": "That completes Consumer Disclosures and Notices. The notice names the pest, the pesticide and its active ingredient, carries the caution statement word for word, and lists who to call. It reaches the owner and the tenant, before the application, and again when the product changes. A sale at the home comes with the right to cancel, and the paperwork that explains it. And if something's missing, don't apply, don't alter the record, and ask your QM. Next up: contracts and service agreements. Download the quick guide before you go."
+   "vo": "Well done getting through the lesson check. Let's wrap up with your California customer notices quick guide. Here's what to remember. What the notice says. Pest, pesticide and active ingredient, caution statement word for word, four contact numbers, frequency. Who, how, when. Owner (or agent) and tenant, mail, email, posting or in person, commercial: post too, before the application, new pesticide = new notice. Right to cancel. $25+ at home, 3 business days (5 if 65+), same language, Notice of Cancellation in duplicate, tell them out loud. Getting it right. No notice, no application. Never alter a record. Unsure? Ask your QM. Your lesson check score shows here too. Next up is lesson 8: Contracts and service agreements, Part 1 of 3. And select \"Download the California Customer Notices Quick Guide\" to keep the PDF handy on the job. That's it for this lesson, and for consumer disclosures and notices. Next, we start contracts and service agreements. See you there.",
+   "vo_in": "Well done getting through the lesson check. Let's wrap up with your California customer notices quick guide. Here's what to remember.",
+   "vo_out": "That's it for this lesson, and for consumer disclosures and notices. Next, we start contracts and service agreements. See you there.",
+   "clips": {
+    "intro": {
+     "src": "assets/audio/s19_intro.mp3",
+     "dur": 64.539,
+     "cues": [
+      {
+       "t": 0.15,
+       "text": "Well done getting through the lesson check. Let's wrap up with your California customer notices quick guide. Here's what to remember.",
+       "sel": ".topic, .stitle"
+      },
+      {
+       "t": 6.84,
+       "text": "What the notice says. Pest, pesticide and active ingredient, caution statement word for word, four contact numbers, frequency.",
+       "sel": ".take li:nth-child(1)"
+      },
+      {
+       "t": 14.94,
+       "text": "Who, how, when. Owner (or agent) and tenant, mail, email, posting or in person, commercial: post too, before the application, new pesticide = new notice.",
+       "sel": ".take li:nth-child(2)"
+      },
+      {
+       "t": 26.644,
+       "text": "Right to cancel. $25+ at home, 3 business days (5 if 65+), same language, Notice of Cancellation in duplicate, tell them out loud.",
+       "sel": ".take li:nth-child(3)"
+      },
+      {
+       "t": 37.26,
+       "text": "Getting it right. No notice, no application. Never alter a record. Unsure? Ask your QM.",
+       "sel": ".take li:nth-child(4)"
+      },
+      {
+       "t": 43.893,
+       "text": "Your lesson check score shows here too.",
+       "sel": ".scorechip"
+      },
+      {
+       "t": 45.855,
+       "text": "Next up is lesson 8: Contracts and service agreements, Part 1 of 3.",
+       "sel": ".nextchip"
+      },
+      {
+       "t": 50.641,
+       "text": "And select \"Download the California Customer Notices Quick Guide\" to keep the PDF handy on the job.",
+       "sel": ".lbtns"
+      },
+      {
+       "t": 56.703,
+       "text": "That's it for this lesson, and for consumer disclosures and notices. Next, we start contracts and service agreements. See you there.",
+       "sel": null
+      }
+     ]
+    },
+    "items": [],
+    "outro": null
+   }
   }
  ],
  "questions": [
