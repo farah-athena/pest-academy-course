@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="PestAcademy_OP-M01-L21" version="2.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="ORG-OP-M01-L21">
+    <organization identifier="ORG-OP-M01-L21">
+      <title>OP-M01-L21 Supervising licensed personnel (Part 2 of 2)</title>
+      <item identifier="ITEM-OP-M01-L21" identifierref="RES-OP-M01-L21" isvisible="true">
+        <title>Supervising licensed personnel (Part 2 of 2)</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-OP-M01-L21" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="assets/audio/s01_intro.mp3"/>
+      <file href="assets/audio/s02_intro.mp3"/>
+      <file href="assets/audio/s03_i0.mp3"/>
+      <file href="assets/audio/s03_i1.mp3"/>
+      <file href="assets/audio/s03_i2.mp3"/>
+      <file href="assets/audio/s03_i3.mp3"/>
+      <file href="assets/audio/s03_intro.mp3"/>
+      <file href="assets/audio/s03_outro.mp3"/>
+      <file href="assets/audio/s04_i0.mp3"/>
+      <file href="assets/audio/s04_i1.mp3"/>
+      <file href="assets/audio/s04_i2.mp3"/>
+      <file href="assets/audio/s04_i3.mp3"/>
+      <file href="assets/audio/s04_intro.mp3"/>
+      <file href="assets/audio/s04_outro.mp3"/>
+      <file href="assets/audio/s05_intro.mp3"/>
+      <file href="assets/audio/s05_outro.mp3"/>
+      <file href="assets/audio/s06_intro.mp3"/>
+      <file href="assets/audio/s06_outro.mp3"/>
+      <file href="assets/audio/s07_i0.mp3"/>
+      <file href="assets/audio/s07_i1.mp3"/>
+      <file href="assets/audio/s07_i2.mp3"/>
+      <file href="assets/audio/s07_i3.mp3"/>
+      <file href="assets/audio/s07_i4.mp3"/>
+      <file href="assets/audio/s07_i5.mp3"/>
+      <file href="assets/audio/s07_i6.mp3"/>
+      <file href="assets/audio/s07_intro.mp3"/>
+      <file href="assets/audio/s07_outro.mp3"/>
+      <file href="assets/audio/s08_intro.mp3"/>
+      <file href="assets/audio/s08_outro.mp3"/>
+      <file href="assets/audio/s09_i0.mp3"/>
+      <file href="assets/audio/s09_i1.mp3"/>
+      <file href="assets/audio/s09_i2.mp3"/>
+      <file href="assets/audio/s09_i3.mp3"/>
+      <file href="assets/audio/s09_i4.mp3"/>
+      <file href="assets/audio/s09_i5.mp3"/>
+      <file href="assets/audio/s09_intro.mp3"/>
+      <file href="assets/audio/s09_outro.mp3"/>
+      <file href="assets/audio/s10_intro.mp3"/>
+      <file href="assets/audio/s10_outro.mp3"/>
+      <file href="assets/audio/s11_intro.mp3"/>
+      <file href="assets/audio/s11_outro.mp3"/>
+      <file href="assets/audio/s12_i0.mp3"/>
+      <file href="assets/audio/s12_i1.mp3"/>
+      <file href="assets/audio/s12_i2.mp3"/>
+      <file href="assets/audio/s12_i3.mp3"/>
+      <file href="assets/audio/s12_i4.mp3"/>
+      <file href="assets/audio/s12_intro.mp3"/>
+      <file href="assets/audio/s12_outro.mp3"/>
+      <file href="assets/audio/s13_intro.mp3"/>
+      <file href="assets/audio/s13_outro.mp3"/>
+      <file href="assets/audio/s14_intro.mp3"/>
+      <file href="assets/audio/s14_outro.mp3"/>
+      <file href="assets/audio/s15_intro.mp3"/>
+      <file href="assets/audio/s15_outro.mp3"/>
+      <file href="assets/audio/s16_intro.mp3"/>
+      <file href="assets/audio/s16_outro.mp3"/>
+      <file href="assets/audio/s17_intro.mp3"/>
+      <file href="assets/audio/s18_intro.mp3"/>
+      <file href="assets/audio/s19_intro.mp3"/>
+      <file href="assets/fonts/FONTS-LICENSE.txt"/>
+      <file href="assets/fonts/Inter.woff2"/>
+      <file href="assets/fonts/Poppins-Bold.woff2"/>
+      <file href="assets/fonts/Poppins-SemiBold.woff2"/>
+      <file href="assets/img/ill/coach.jpg"/>
+      <file href="assets/img/ill/hero.jpg"/>
+      <file href="assets/img/ill/ppe.jpg"/>
+      <file href="assets/img/ill/records.jpg"/>
+      <file href="assets/img/ill/ridealong.jpg"/>
+      <file href="assets/img/marcus_celebrate.png"/>
+      <file href="assets/img/marcus_concerned.png"/>
+      <file href="assets/img/marcus_explain.png"/>
+      <file href="assets/img/marcus_think.png"/>
+      <file href="assets/img/marcus_welcome.png"/>
+      <file href="css/player.css"/>
+      <file href="index.html"/>
+      <file href="js/blocks.js"/>
+      <file href="js/content.js"/>
+      <file href="js/lesson.js"/>
+      <file href="js/player.js"/>
+      <file href="js/scorm12.js"/>
+      <file href="resources/OP-M01-L21_Day_to_Day_Supervision_Quick_Map.pdf"/>
+    </resource>
+  </resources>
+</manifest>
