@@ -700,12 +700,12 @@ window.COURSE = {
     ]
    ],
    "options": [
-    "No. He may apply only with a licensed person present at all times",
     "Yes. He is still inside his 90 days",
     "Yes, if the field representative approves by phone",
+    "No. He may apply only with a licensed person present at all times",
     "Yes, if the label allows a trainee to apply"
    ],
-   "answer": 0,
+   "answer": 2,
    "correct": "Correct. A trainee may apply for 90 days from the date of employment only under direct supervision, which means a licensed field representative or operator is present at all times. A phone call is not presence (BPC 8551.5).",
    "wrong": "Not quite. Read the training rule again: what must the licensed person be doing at all times?",
    "vo_in": "Here's practice check 1. Luis is a new hire, and he's on day forty. Should he go alone?",
@@ -713,7 +713,7 @@ window.COURSE = {
    "clips": {
     "intro": {
      "src": "assets/audio/s06_intro.mp3",
-     "dur": 42.394,
+     "dur": 42.403,
      "cues": [
       {
        "t": 0.15,
@@ -732,26 +732,26 @@ window.COURSE = {
       },
       {
        "t": 24.135,
-       "text": "A: No. He may apply only with a licensed person present at all times.",
+       "text": "A: Yes. He is still inside his 90 days.",
        "sel": ".opts .opt:nth-child(1)"
       },
       {
-       "t": 29.474,
-       "text": "B: Yes. He is still inside his 90 days.",
+       "t": 27.966,
+       "text": "B: Yes, if the field representative approves by phone.",
        "sel": ".opts .opt:nth-child(2)"
       },
       {
-       "t": 33.095,
-       "text": "C: Yes, if the field representative approves by phone.",
+       "t": 31.851,
+       "text": "C: No. He may apply only with a licensed person present at all times.",
        "sel": ".opts .opt:nth-child(3)"
       },
       {
-       "t": 36.985,
+       "t": 36.995,
        "text": "D: Yes, if the label allows a trainee to apply.",
        "sel": ".opts .opt:nth-child(4)"
       },
       {
-       "t": 40.426,
+       "t": 40.436,
        "text": "Pick one, then select Submit.",
        "sel": ".actbar"
       }
@@ -770,7 +770,7 @@ window.COURSE = {
      ]
     }
    },
-   "vo": "Here's practice check 1. Luis is a new hire, and he's on day forty. Should he go alone? Luis is on day 40 of his first 90 days. May he start the Branch 2 ant treatment alone? Here are the facts. Trainee: Luis Rivera, hired 12 Oct 2026. Day count: Day 40 of 90. Next job: Branch 2 ant treatment. Field representative: 'Running late'. A: No. He may apply only with a licensed person present at all times. B: Yes. He is still inside his 90 days. C: Yes, if the field representative approves by phone. D: Yes, if the label allows a trainee to apply. Pick one, then select Submit. So remember: for a trainee, a phone call is not presence. Now let's open the authorization packet."
+   "vo": "Here's practice check 1. Luis is a new hire, and he's on day forty. Should he go alone? Luis is on day 40 of his first 90 days. May he start the Branch 2 ant treatment alone? Here are the facts. Trainee: Luis Rivera, hired 12 Oct 2026. Day count: Day 40 of 90. Next job: Branch 2 ant treatment. Field representative: 'Running late'. A: Yes. He is still inside his 90 days. B: Yes, if the field representative approves by phone. C: No. He may apply only with a licensed person present at all times. D: Yes, if the label allows a trainee to apply. Pick one, then select Submit. So remember: for a trainee, a phone call is not presence. Now let's open the authorization packet."
   },
   {
    "id": "s07",
@@ -1510,12 +1510,12 @@ window.COURSE = {
     ]
    ],
    "options": [
-    "Hold. Don't prepare, tell the dispatcher you'll start when it's approved, and note the request",
     "Mix it now and get the approval signed later",
     "Mix half now and half after approval",
+    "Hold. Don't prepare, tell the dispatcher you'll start when it's approved, and note the request",
     "Ask any applicator on shift to sign for it"
    ],
-   "answer": 0,
+   "answer": 2,
    "correct": "Correct. 'Approval will follow' is a hold. Nothing is prepared before the work order is approved, because an operator or field representative must complete the contract before the work is done (BPC 8506.1(b)).",
    "wrong": "Not quite. What must exist before anything is prepared?",
    "vo_in": "Practice check 2. A text arrives from the dispatcher: approval will follow. What do you do?",
@@ -1523,7 +1523,7 @@ window.COURSE = {
    "clips": {
     "intro": {
      "src": "assets/audio/s11_intro.mp3",
-     "dur": 46.319,
+     "dur": 46.154,
      "cues": [
       {
        "t": 0.15,
@@ -1542,26 +1542,26 @@ window.COURSE = {
       },
       {
        "t": 28.751,
-       "text": "A: Hold. Don't prepare, tell the dispatcher you'll start when it's approved, and note the request.",
+       "text": "A: Mix it now and get the approval signed later.",
        "sel": ".opts .opt:nth-child(1)"
       },
       {
-       "t": 35.074,
-       "text": "B: Mix it now and get the approval signed later.",
+       "t": 32.048,
+       "text": "B: Mix half now and half after approval.",
        "sel": ".opts .opt:nth-child(2)"
       },
       {
-       "t": 38.323,
-       "text": "C: Mix half now and half after approval.",
+       "t": 34.931,
+       "text": "C: Hold. Don't prepare, tell the dispatcher you'll start when it's approved, and note the request.",
        "sel": ".opts .opt:nth-child(3)"
       },
       {
-       "t": 41.225,
+       "t": 41.06,
        "text": "D: Ask any applicator on shift to sign for it.",
        "sel": ".opts .opt:nth-child(4)"
       },
       {
-       "t": 44.352,
+       "t": 44.186,
        "text": "Pick one, then select Submit.",
        "sel": ".actbar"
       }
@@ -1580,7 +1580,7 @@ window.COURSE = {
      ]
     }
    },
-   "vo": "Practice check 2. A text arrives from the dispatcher: approval will follow. What do you do? At 6:55 the dispatcher texts: 'Customer's in a hurry. Mix for WO-4421 now, approval will follow.' There is no approved order yet. What do you do? Here are the facts. Time: 6:55 am, Monday. From: Dispatcher (text). Work order: WO-4421 (fictional). Approval: Not yet. A: Hold. Don't prepare, tell the dispatcher you'll start when it's approved, and note the request. B: Mix it now and get the approval signed later. C: Mix half now and half after approval. D: Ask any applicator on shift to sign for it. Pick one, then select Submit. So remember: no approved order, no preparation. Now let's walk the whole flow, from request to release."
+   "vo": "Practice check 2. A text arrives from the dispatcher: approval will follow. What do you do? At 6:55 the dispatcher texts: 'Customer's in a hurry. Mix for WO-4421 now, approval will follow.' There is no approved order yet. What do you do? Here are the facts. Time: 6:55 am, Monday. From: Dispatcher (text). Work order: WO-4421 (fictional). Approval: Not yet. A: Mix it now and get the approval signed later. B: Mix half now and half after approval. C: Hold. Don't prepare, tell the dispatcher you'll start when it's approved, and note the request. D: Ask any applicator on shift to sign for it. Pick one, then select Submit. So remember: no approved order, no preparation. Now let's walk the whole flow, from request to release."
   },
   {
    "id": "s12",
@@ -1816,12 +1816,12 @@ window.COURSE = {
     ]
    ],
    "options": [
-    "Hold the release until the notice is ready to go, no later than before application",
     "Release now and give the notice after the application",
+    "Hold the release until the notice is ready to go, no later than before application",
     "Release and ask the customer to sign later",
     "Release if the applicator says the job is small"
    ],
-   "answer": 0,
+   "answer": 1,
    "correct": "Correct. For a Branch 2 application, the written notice must be provided no later than prior to application, and a changed pesticide needs a new notice (BPC 8538(b)). Release is your decision: with a missing item, you hold.",
    "wrong": "Not quite. When must a Branch 2 notice be provided?",
    "vo_in": "Practice check 3. Everything passed, but one item is missing. What's the best action?",
@@ -1829,7 +1829,7 @@ window.COURSE = {
    "clips": {
     "intro": {
      "src": "assets/audio/s13_intro.mp3",
-     "dur": 40.087,
+     "dur": 39.843,
      "cues": [
       {
        "t": 0.15,
@@ -1848,26 +1848,26 @@ window.COURSE = {
       },
       {
        "t": 22.492,
-       "text": "A: Hold the release until the notice is ready to go, no later than before application.",
+       "text": "A: Release now and give the notice after the application.",
        "sel": ".opts .opt:nth-child(1)"
       },
       {
-       "t": 28.073,
-       "text": "B: Release now and give the notice after the application.",
+       "t": 26.275,
+       "text": "B: Hold the release until the notice is ready to go, no later than before application.",
        "sel": ".opts .opt:nth-child(2)"
       },
       {
-       "t": 31.86,
+       "t": 31.617,
        "text": "C: Release and ask the customer to sign later.",
        "sel": ".opts .opt:nth-child(3)"
       },
       {
-       "t": 34.953,
+       "t": 34.71,
        "text": "D: Release if the applicator says the job is small.",
        "sel": ".opts .opt:nth-child(4)"
       },
       {
-       "t": 38.119,
+       "t": 37.876,
        "text": "Pick one, then select Submit.",
        "sel": ".actbar"
       }
@@ -1886,7 +1886,7 @@ window.COURSE = {
      ]
     }
    },
-   "vo": "Practice check 3. Everything passed, but one item is missing. What's the best action? Everything has passed the checks, but the written notice for the owner and tenant isn't ready. The applicator is waiting. What do you do? Here are the facts. Checks: All passed. Written notice: Not ready. Applicator: Waiting at the bench. Job: Branch 2 application. A: Hold the release until the notice is ready to go, no later than before application. B: Release now and give the notice after the application. C: Release and ask the customer to sign later. D: Release if the applicator says the job is small. Pick one, then select Submit. Release is your decision, and a missing notice means hold. Now, two situations from the field."
+   "vo": "Practice check 3. Everything passed, but one item is missing. What's the best action? Everything has passed the checks, but the written notice for the owner and tenant isn't ready. The applicator is waiting. What do you do? Here are the facts. Checks: All passed. Written notice: Not ready. Applicator: Waiting at the bench. Job: Branch 2 application. A: Release now and give the notice after the application. B: Hold the release until the notice is ready to go, no later than before application. C: Release and ask the customer to sign later. D: Release if the applicator says the job is small. Pick one, then select Submit. Release is your decision, and a missing notice means hold. Now, two situations from the field."
   },
   {
    "id": "s14",
